@@ -1,1 +1,0 @@
-in mantra main index.html is linked with Sanskrit with English interface version
