@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Sacred Mantras Portal</title>
+    <meta name="description" content="Learn about Sacred Mantras Portal - our mission to share authentic Hindu mantras in Sanskrit with user-friendly multilingual interface for spiritual growth and inner peace.">
+    <meta name="keywords" content="about sacred mantras, Hindu mantras mission, spiritual growth, meditation platform, Sanskrit mantras">
+    <meta name="author" content="Sacred Mantras Portal">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Roboto:wght@400;500;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #d97706;
+            --primary-dark: #b45309;
+            --primary-light: #fbbf24;
+            --accent: #7c3aed;
+            --text: #1f2937;
+            --text-light: #6b7280;
+            --bg: #fef7ed;
+            --card-bg: #ffffff;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-hover: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.7;
+            background-color: var(--bg);
+            color: var(--text);
+            background-image: radial-gradient(#fbbf24 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            color: var(--primary-dark);
+        }
+
+        /* Navbar Styles */
+        .navbar {
+            position: sticky;
+            top: 0;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow);
+            z-index: 1000;
+            padding: 0 20px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.8rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .logo-icon {
+            margin-right: 10px;
+            font-size: 2.2rem;
+            filter: drop-shadow(0 2px 4px rgba(217, 119, 6, 0.3));
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .nav-item {
+            position: relative;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 500;
+            padding: 10px 0;
+            transition: color 0.3s;
+            display: flex;
+            align-items: center;
+            position: relative;
+        }
+
+        .nav-link:hover {
+            color: var(--primary);
+        }
+
+        .nav-link.active {
+            color: var(--primary);
+        }
+
+        .nav-link.active::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--primary);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--primary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Search Bar */
+        .search-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .search-box {
+            display: flex;
+            align-items: center;
+            background: #f5f5f5;
+            border-radius: 50px;
+            padding: 8px 16px;
+            transition: all 0.3s;
+            border: 1px solid transparent;
+        }
+
+        .search-box:focus-within {
+            background: #fff;
+            box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.1);
+            border-color: var(--primary-light);
+        }
+
+        .search-input {
+            border: none;
+            background: transparent;
+            outline: none;
+            width: 180px;
+            padding: 4px 8px;
+            font-family: 'Open Sans', sans-serif;
+        }
+
+        .search-btn {
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            font-family: 'Open Sans', sans-serif;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            white-space: nowrap;
+        }
+
+        .search-btn:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.2);
+        }
+
+        /* Hamburger Menu */
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: #333;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #fef7ed 0%, #fffbeb 100%);
+            padding: 80px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23fbbf24' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E");
+            opacity: 0.5;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: var(--primary-dark);
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            color: var(--text-light);
+            margin-bottom: 30px;
+            font-weight: 400;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 14px 32px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(217, 119, 6, 0.3);
+        }
+
+        .cta-button:hover {
+            background: var(--primary-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(217, 119, 6, 0.4);
+        }
+
+        /* Main Content */
+        .content {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 3px;
+            background: var(--primary);
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* About Section */
+        .about-content {
+            display: flex;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+
+        .about-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text);
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+        }
+
+        
+
+        /* Values Section */
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .value-card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .value-icon {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .value-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--primary-dark);
+        }
+
+        .value-desc {
+            color: var(--text-light);
+            font-size: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1f2937;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 0 auto;
+            color: #9ca3af;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Styles */
+        @media screen and (max-width: 950px) {
+            .hamburger {
+                display: block;
+            }
+
+            .nav-menu {
+                position: fixed;
+                left: -100%;
+                top: 80px;
+                flex-direction: column;
+                background-color: white;
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+                padding: 20px 0;
+                gap: 0;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-item {
+                margin: 15px 0;
+                width: 100%;
+            }
+
+            .search-container {
+                margin-top: 15px;
+                width: 100%;
+                justify-content: center;
+                flex-direction: column;
+            }
+
+            .search-box {
+                width: 100%;
+                margin-bottom: 10px;
+            }
+
+            .search-input {
+                width: 100%;
+            }
+
+            .search-btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            
+        }
+
+        @media screen and (max-width: 768px) {
+            .values-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .hero {
+                padding: 60px 20px;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .content {
+                padding: 0 15px;
+            }
+            
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .nav-container {
+                padding: 0 15px;
+            }
+            
+            .navbar {
+                padding: 0 15px;
+            }
+            
+            .search-btn {
+                padding: 8px 16px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🕉️</span>
+                Sacred Mantras Portal
+            </a>
+            
+            <ul class="nav-menu">
+                
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link active">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="languages.html" class="nav-link">Languages</a>
+                </li>
+                <li class="nav-item">
+                    <a href="disclaimer.html" class="nav-link">Disclaimer</a>
+                </li>
+                <li class="nav-item">
+                    <a href="privacypolicy.html" class="nav-link">Privacy Policy</a>
+                </li>
+                <li class="nav-item">
+                    <div class="search-container">
+                        <div class="search-box">
+                            <input type="text" class="search-input" placeholder="Search mantras...">
+                        </div>
+                        <button class="search-btn">
+                            <i class="fas fa-search"></i> Search
+                        </button>
+                    </div>
+                </li>
+            </ul>
+            
+            <button class="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+<!--    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">About Sacred Mantras Portal</h1>
+            <p class="hero-subtitle">Learn about our mission to share authentic Hindu mantras and promote spiritual growth for all seekers</p>
+            <a href="#about" class="cta-button">Discover Our Mission</a>
+        </div>
+    </section> -->
+
+    <!-- Main Content -->
+    <main class="content" id="about">
+        <div class="section-title">
+            <h2>Privacy Policy</h2>
+        </div>
+        
+        <div class="about-content">
+            <div class="about-text">
+                <p>Sacred Mantras Portal respects your privacy. We do not collect, store, or share any personal information from visitors. Our website does not use tracking tools or cookies to gather personal data. We only display ads through Google AdSense to support the site, without compromising user privacy. By using our website, you agree to our commitment to safe and private browse.</p>
+
+                </div>
+            
+            
+        </div>
+        
+        <div class="section-title">
+            <h2>Our Values</h2>
+        </div>
+        
+        <div class="values-grid">
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-globe"></i>
+                </div>
+                <h3 class="value-title">Accessibility</h3>
+                <p class="value-desc">We provide sacred mantras in multiple languages, making them accessible to seekers worldwide regardless of their background or location.</p>
+            </div>
+            
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h3 class="value-title">Devotion</h3>
+                <p class="value-desc">Our platform is built with sincere devotion to preserve and share the authentic spiritual traditions of Hindu mantras.</p>
+            </div>
+            
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-hand-holding-heart"></i>
+                </div>
+                <h3 class="value-title">Service</h3>
+                <p class="value-desc">We serve the spiritual community without any commercial motives, keeping all content completely free and accessible to everyone.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-bottom">
+            <p>© 2023 Sacred Mantras Portal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        
+        // Close menu when clicking outside on mobile
+        document.addEventListener('click', (e) => {
+            if (window.innerWidth <= 950 && 
+                !e.target.closest('.nav-menu') && 
+                !e.target.closest('.hamburger')) {
+                navMenu.classList.remove('active');
+            }
+        });
+
+        // Search functionality
+        const searchInput = document.querySelector('.search-input');
+        const searchBtn = document.querySelector('.search-btn');
+
+        function performSearch() {
+            const searchTerm = searchInput.value.trim();
+            if (searchTerm) {
+                alert(`Searching for: ${searchTerm}`);
+                // In a real implementation, you would redirect to search results
+                // window.location.href = `search.html?q=${encodeURIComponent(searchTerm)}`;
+            }
+        }
+
+        searchBtn.addEventListener('click', performSearch);
+        searchInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                performSearch();
+            }
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.padding = '0 20px';
+                navbar.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.1)';
+            } else {
+                navbar.style.padding = '0 20px';
+                navbar.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
+            }
+        });
+    </script>
+
+    <!-- ATTENTION !!-->
+<!-- Enhanced search with real-time suggestions -->
+<style>
+  /* Search suggestions dropdown styles */
+  .search-suggestions {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    max-height: 300px;
+    overflow-y: auto;
+    z-index: 1000;
+    display: none;
+    margin-top: 5px;
+  }
+
+  .search-suggestion-item {
+    padding: 12px 20px;
+    cursor: pointer;
+    border-bottom: 1px solid #f0f0f0;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .search-suggestion-item:hover {
+    background-color: #fef7ed;
+    color: var(--primary);
+  }
+
+  .search-suggestion-item:last-child {
+    border-bottom: none;
+  }
+
+  .search-suggestion-item i {
+    color: var(--primary);
+    font-size: 0.9rem;
+  }
+
+  .search-suggestion-text {
+    flex: 1;
+  }
+
+  .search-container {
+    position: relative;
+  }
+
+  /* Mobile adjustments */
+  @media screen and (max-width: 950px) {
+    .search-suggestions {
+      position: relative;
+      margin-top: 10px;
+      border-radius: 12px;
+    }
+  }
+</style>
+
+<script>
+// List of mantras for this specific language (English example)
+const mantras = [
+  { title: "Hanuman Chalisa", url: "sanskrit-hanuman-chalisa.html", icon: "" },
+  { title: "Gayatri Mantra", url: "sanskrit-gayatri-mantra.html", icon: "" },
+  { title: "Shiva Tandav Stotram", url: "sanskrit-shiva-tandav-stotram.html", icon: "" },
+  { title: "Vishnu Sahasranama", url: "sanskrit-vishnu-sahasranama.html", icon: "" },
+  { title: "Lakshmi Mantra", url: "sanskrit-lakshmi-mantra.html", icon: "" },
+  { title: "Durga Stuti", url: "sanskrit-shri-durga-stuti.html", icon: "" },
+  { title: "Ganesh Mantra", url: "sanskrit-ganesh-mantra.html", icon: "" }
+];
+
+// Use different variable names to avoid conflicts
+const mantraSearchInput = document.querySelector('.search-input');
+const mantraSearchBtn = document.querySelector('.search-btn');
+const searchContainer = document.querySelector('.search-container');
+
+// Create and append suggestions dropdown
+const suggestionsDropdown = document.createElement('div');
+suggestionsDropdown.className = 'search-suggestions';
+searchContainer.appendChild(suggestionsDropdown);
+
+// Function to show suggestions
+function showMantraSuggestions(query) {
+  const filteredMantras = mantras.filter(mantra => 
+    mantra.title.toLowerCase().includes(query.toLowerCase())
+  );
+
+  suggestionsDropdown.innerHTML = '';
+
+  if (filteredMantras.length === 0 && query.length > 0) {
+    const noResults = document.createElement('div');
+    noResults.className = 'search-suggestion-item';
+    noResults.innerHTML = `
+      <i class="fas fa-search"></i>
+      <span class="search-suggestion-text">No mantras found for "${query}"</span>
+    `;
+    suggestionsDropdown.appendChild(noResults);
+  } else {
+    filteredMantras.forEach(mantra => {
+      const suggestionItem = document.createElement('div');
+      suggestionItem.className = 'search-suggestion-item';
+      suggestionItem.innerHTML = `
+        <span>${mantra.icon}</span>
+        <span class="search-suggestion-text">${mantra.title}</span>
+        <i class="fas fa-arrow-right"></i>
+      `;
+      
+      suggestionItem.addEventListener('click', () => {
+        window.location.href = mantra.url;
+      });
+      
+      suggestionsDropdown.appendChild(suggestionItem);
+    });
+  }
+
+  // Show dropdown if there are results or search query exists
+  if (query.length > 0) {
+    suggestionsDropdown.style.display = 'block';
+  } else {
+    suggestionsDropdown.style.display = 'none';
+  }
+}
+
+// Event listeners for real-time suggestions
+mantraSearchInput.addEventListener('input', function() {
+  showMantraSuggestions(this.value);
+});
+
+mantraSearchInput.addEventListener('focus', function() {
+  if (this.value.length > 0) {
+    showMantraSuggestions(this.value);
+  }
+});
+
+// Hide suggestions when clicking outside
+document.addEventListener('click', function(e) {
+  if (!searchContainer.contains(e.target)) {
+    suggestionsDropdown.style.display = 'none';
+  }
+});
+
+// Override the existing performSearch function
+window.performSearch = function() {
+  const query = mantraSearchInput.value.toLowerCase().trim();
+  
+  if (!query) {
+    alert("Please enter a mantra name to search");
+    return;
+  }
+  
+  const result = mantras.find(m => m.title.toLowerCase().includes(query));
+
+  if(result) {
+    window.location.href = result.url;
+  } else {
+    alert(`No mantra found for "${query}"! Try: Hanuman Chalisa, Gayatri Mantra, etc.`);
+  }
+};
+
+// Handle Enter key
+mantraSearchInput.addEventListener('keypress', function(e) {
+  if (e.key === 'Enter') {
+    window.performSearch();
+  }
+});
+
+// Handle clicking on search button
+mantraSearchBtn.addEventListener('click', function() {
+  window.performSearch();
+});
+</script>
+</body>
+</html>

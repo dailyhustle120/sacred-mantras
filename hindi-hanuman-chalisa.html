@@ -1,0 +1,1290 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>हनुमान चालीसा - पवित्र मंत्र पोर्टल</title>
+    <meta name="description" content="मूल संस्कृत/हिंदी में पूर्ण हनुमान चालीसा मंत्र पाठ, लाभ और भगवान हनुमान को पारंपरिक भेंट">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600&family=Open+Sans:wght@400;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #d97706;
+            --primary-dark: #b45309;
+            --primary-light: #fbbf24;
+            --accent: #7c3aed;
+            --text: #1f2937;
+            --text-light: #6b7280;
+            --bg: #fef7ed;
+            --card-bg: #ffffff;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.7;
+            background-color: var(--bg);
+            color: var(--text);
+            background-image: radial-gradient(#fbbf24 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            color: var(--primary-dark);
+        }
+
+        /* Navbar Styles */
+        .navbar {
+            position: sticky;
+            top: 0;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow);
+            z-index: 1000;
+            padding: 0 20px;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.8rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .logo-icon {
+            margin-right: 10px;
+            font-size: 2.2rem;
+            filter: drop-shadow(0 2px 4px rgba(217, 119, 6, 0.3));
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .nav-item {
+            position: relative;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 500;
+            padding: 10px 0;
+            transition: color 0.3s;
+            display: flex;
+            align-items: center;
+            position: relative;
+        }
+
+        .nav-link:hover {
+            color: var(--primary);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--primary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Search Bar */
+        .search-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .search-box {
+            display: flex;
+            align-items: center;
+            background: #f5f5f5;
+            border-radius: 50px;
+            padding: 8px 16px;
+            transition: all 0.3s;
+            border: 1px solid transparent;
+        }
+
+        .search-box:focus-within {
+            background: #fff;
+            box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.1);
+            border-color: var(--primary-light);
+        }
+
+        .search-input {
+            border: none;
+            background: transparent;
+            outline: none;
+            width: 180px;
+            padding: 4px 8px;
+            font-family: 'Open Sans', sans-serif;
+        }
+
+        .search-btn {
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            font-family: 'Open Sans', sans-serif;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            white-space: nowrap;
+        }
+
+        .search-btn:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.2);
+        }
+
+        /* Hamburger Menu */
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: #333;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #fef7ed 0%, #fffbeb 100%);
+            padding: 60px 20px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23fbbf24' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E");
+            opacity: 0.5;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: var(--primary-dark);
+            line-height: 1.2;
+        }
+
+        /* Main Content */
+        .content {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .mantra-container {
+            background: white;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            margin-bottom: 40px;
+        }
+
+        .mantra-section {
+            padding: 30px;
+        }
+
+        .mantra-title {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 25px;
+            color: var(--primary-dark);
+            font-weight: 600;
+        }
+
+        .section-title {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            font-size: 1.5rem;
+            margin: 30px 0 15px;
+            color: var(--primary-dark);
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .section-title:first-child {
+            margin-top: 0;
+        }
+
+        /* Mantra Text Styling - Exact spacing from reference site */
+        .mantra-text {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            font-size: 1.8rem;
+            line-height: 1.4;
+            color: var(--text);
+            text-align: center;
+        }
+
+        .mantra-line {
+            margin-bottom: 15px;
+            padding: 5px 0;
+        }
+
+        .mantra-line:last-child {
+            margin-bottom: 0;
+        }
+
+        .double-line {
+            margin-bottom: 25px;
+        }
+
+        .closing-section {
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .closing-line {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        /* Benefits Section Styles */
+        .benefits-content {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        .benefits-content p {
+            margin-bottom: 25px;
+            font-size: 1.1rem;
+            text-align: center;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 35px 0;
+        }
+
+        .benefit-category {
+            background: var(--bg);
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary);
+        }
+
+        .benefit-category h3 {
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .benefit-category ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .benefit-category li {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+            font-size: 0.95rem;
+        }
+
+        .benefit-category li:before {
+            content: "•";
+            color: var(--primary);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .chanting-tips {
+            background: linear-gradient(135deg, #fef7ed 0%, #fffbeb 100%);
+            padding: 25px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+
+        .chanting-tips h3 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: var(--primary-dark);
+        }
+
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .tip {
+            text-align: center;
+        }
+
+        .tip h4 {
+            color: var(--primary-dark);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-size: 1.1rem;
+        }
+
+        .tip p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        .seo-note {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid var(--primary-light);
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        /* Offerings Section Styles */
+        .offerings-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 35px 0;
+        }
+
+        .offering-category {
+            background: var(--bg);
+            padding: 25px;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary);
+            transition: transform 0.3s ease;
+        }
+
+        .offering-category:hover {
+            transform: translateY(-5px);
+        }
+
+        .offering-category h3 {
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .offering-category ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .offering-category li {
+            margin-bottom: 12px;
+            padding-left: 20px;
+            position: relative;
+            font-size: 1rem;
+        }
+
+        .offering-category li:before {
+            content: "•";
+            color: var(--primary);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .offering-item {
+            margin-bottom: 15px;
+        }
+
+        .offering-item strong {
+            color: var(--primary-dark);
+        }
+
+        .offering-significance {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-top: 5px;
+            font-style: italic;
+        }
+
+        .ritual-guide {
+            background: linear-gradient(135deg, #fef7ed 0%, #fffbeb 100%);
+            padding: 30px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+
+        .ritual-guide h3 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: var(--primary-dark);
+        }
+
+        .guide-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .guide-step {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .guide-step h4 {
+            color: var(--primary-dark);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-size: 1.1rem;
+        }
+
+        .guide-step p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1f2937;
+            color: white;
+            padding: 20px;
+            margin-top: 80px;
+            text-align: center;
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 0 auto;
+            color: #9ca3af;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Styles */
+        @media screen and (max-width: 950px) {
+            .hamburger {
+                display: block;
+            }
+
+            .nav-menu {
+                position: fixed;
+                left: -100%;
+                top: 80px;
+                flex-direction: column;
+                background-color: white;
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+                padding: 20px 0;
+                gap: 0;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-item {
+                margin: 15px 0;
+                width: 100%;
+            }
+
+            .search-container {
+                margin-top: 15px;
+                width: 100%;
+                justify-content: center;
+                flex-direction: column;
+            }
+
+            .search-box {
+                width: 100%;
+                margin-bottom: 10px;
+            }
+
+            .search-input {
+                width: 100%;
+            }
+
+            .search-btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .mantra-section {
+                padding: 25px;
+            }
+
+            .mantra-text {
+                font-size: 1.5rem;
+            }
+
+            .mantra-title {
+                font-size: 1.8rem;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .mantra-info {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .benefits-grid, .offerings-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .tips-grid, .guide-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .benefit-category, .offering-category {
+                padding: 15px;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .content {
+                padding: 0 15px;
+            }
+            
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .nav-container {
+                padding: 0 15px;
+            }
+            
+            .navbar {
+                padding: 0 15px;
+            }
+            
+            .mantra-section {
+                padding: 20px 15px;
+            }
+            
+            .mantra-text {
+                font-size: 1.3rem;
+            }
+            
+            .mantra-title {
+                font-size: 1.6rem;
+            }
+            
+            .closing-line {
+                font-size: 1.4rem;
+            }
+            
+            .search-btn {
+                padding: 8px 16px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="hindi-index.html" class="logo">
+                <span class="logo-icon">🕉️</span>
+                पवित्र मंत्र पोर्टल
+            </a>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">हमारे बारे में</a>
+                </li>
+                <li class="nav-item">
+                    <a href="languages.html" class="nav-link">भाषाएँ</a>
+                </li>
+                <li class="nav-item">
+                    <a href="disclaimer.html" class="nav-link">अस्वीकरण</a>
+                </li>
+                <li class="nav-item">
+                    <a href="privacypolicy.html" class="nav-link">गोपनीयता नीति</a>
+                </li>
+                <li class="nav-item">
+                    <div class="search-container">
+                        <div class="search-box">
+                            <input type="text" class="search-input" placeholder="मंत्र खोजें...">
+                        </div>
+                        <button class="search-btn">
+                            <i class="fas fa-search"></i> खोजें
+                        </button>
+                    </div>
+                </li>
+            </ul>
+            
+            <button class="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">हनुमान चालीसा</h1>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="content">
+        <div class="mantra-container">
+            <div class="mantra-section">
+                
+                
+                <div class="mantra-text">
+                    <div class="section-title">दोहा</div>
+                    
+                    <div class="mantra-line double-line">श्रीगुरु चरन सरोज रज निज मनु मुकुरु सुधारि । <br>
+                    बरनउँ रघुबर बिमल जसु जो दायकु फल चारि ॥</div>
+                    
+                    <div class="mantra-line double-line">बुद्धिहीन तनु जानिके, सुमिरौं पवन कुमार ।<br>
+                    बल बुधि विद्या देहु मोहि, हरहु कलेश विकार ॥</div>
+                    
+                    <div class="section-title">चौपाई</div>
+                    
+                    <div class="mantra-line">जय हनुमान ज्ञान गुन सागर ।<br>
+                    जय कपीस तिहुँ लोक उजागर ॥</div>
+                    
+                    <div class="mantra-line">राम दूत अतुलित बल धामा ।<br>
+                    अंजनि पुत्र पवनसुत नामा ॥</div>
+                    
+                    <div class="mantra-line">महाबीर बिक्रम बजरंगी ।<br>
+                    कुमति निवार सुमति के संगी ॥</div>
+                    
+                    <div class="mantra-line">कंचन बरन बिराज सुबेसा ।<br>
+                    कानन कुंडल कुँचित केसा ॥</div>
+                    
+                    <div class="mantra-line">हाथ बज्र अरु ध्वजा बिराजे ।<br>
+                    काँधे मूँज जनेऊ साजे ॥</div>
+                    
+                    <div class="mantra-line">शंकर सुवन केसरी नंदन ।<br>
+                    तेज प्रताप महा जगवंदन ॥</div>
+                    
+                    <div class="mantra-line">विद्यावान गुनी अति चातुर ।<br>
+                    राम काज करिबे को आतुर ॥</div>
+                    
+                    <div class="mantra-line">प्रभु चरित्र सुनिबे को रसिया ।<br>
+                    राम लखन सीता मनबसिया ॥</div>
+                    
+                    <div class="mantra-line">सूक्ष्म रूप धरि सियहि दिखावा ।<br>
+                    विकट रूप धरि लंक जरावा ॥</div>
+                    
+                    <div class="mantra-line">भीम रूप धरि असुर सँहारे ।<br>
+                    रामचंद्र के काज सवाँरे ॥</div>
+                    
+                    <div class="mantra-line">लाय सजीवन लखन जियाए ।<br>
+                    श्री रघुबीर हरषि उर लाए ॥</div>
+                    
+                    <div class="mantra-line">रघुपति कीन्ही बहुत बड़ाई ।<br>
+                    तुम मम प्रिय भरत-हि सम भाई ॥</div>
+                    
+                    <div class="mantra-line">सहस बदन तुम्हरो जस गावै ।<br>
+                    अस कहि श्रीपति कंठ लगावै ॥</div>
+                    
+                    <div class="mantra-line">सनकादिक ब्रह्मादि मुनीसा ।<br>
+                    नारद सारद सहित अहीसा ॥</div>
+                    
+                    <div class="mantra-line">जम कुबेर दिगपाल जहाँ ते ।<br>
+                    कवि कोविद कहि सके कहाँ ते ॥</div>
+                    
+                    <div class="mantra-line">तुम उपकार सुग्रीवहि कीन्हा ।<br>
+                    राम मिलाय राज पद दीन्हा ॥</div>
+                    
+                    <div class="mantra-line">तुम्हरो मंत्र बिभीषण माना ।<br>
+                    लंकेश्वर भये सब जग जाना ॥</div>
+                    
+                    <div class="mantra-line">जुग सहस्त्र जोजन पर भानू ।<br>
+                    लिल्यो ताहि मधुर फ़ल जानू ॥</div>
+                    
+                    <div class="mantra-line">प्रभु मुद्रिका मेलि मुख माही ।<br>
+                    जलधि लाँघि गए अचरज नाही ॥</div>
+                    
+                    <div class="mantra-line">दुर्गम काज जगत के जेते ।<br>
+                    सुगम अनुग्रह तुम्हरे तेते ॥</div>
+                    
+                    <div class="mantra-line">राम दुआरे तुम रखवारे ।<br>
+                    होत ना आज्ञा बिनु पैसारे ॥</div>
+                    
+                    <div class="mantra-line">सब सुख लहैं तुम्हारी सरना ।<br>
+                    तुम रक्षक काहु को डरना ॥</div>
+                    
+                    <div class="mantra-line">आपन तेज सम्हारो आपै ।<br>
+                    तीनों लोक हाँक तै कापै ॥</div>
+                    
+                    <div class="mantra-line">भूत पिशाच निकट नहि आवै ।<br>
+                    महावीर जब नाम सुनावै ॥</div>
+                    
+                    <div class="mantra-line">नासै रोग हरे सब पीरा ।<br>
+                    जपत निरंतर हनुमत बीरा ॥</div>
+                    
+                    <div class="mantra-line">संकट तै हनुमान छुडावै ।<br>
+                    मन क्रम वचन ध्यान जो लावै ॥</div>
+                    
+                    <div class="mantra-line">सब पर राम तपस्वी राजा ।<br>
+                    तिनके काज सकल तुम साजा ॥</div>
+                    
+                    <div class="mantra-line">और मनोरथ जो कोई लावै ।<br>
+                    सोई अमित जीवन फल पावै ॥</div>
+                    
+                    <div class="mantra-line">चारों जुग परताप तुम्हारा ।<br>
+                    है परसिद्ध जगत उजियारा ॥</div>
+                    
+                    <div class="mantra-line">साधु संत के तुम रखवारे ।<br>
+                    असुर निकंदन राम दुलारे ॥</div>
+                    
+                    <div class="mantra-line">अष्ट सिद्धि नौ निधि के दाता ।<br>
+                    अस बर दीन जानकी माता ॥</div>
+                    
+                    <div class="mantra-line">राम रसायन तुम्हरे पासा ।<br>
+                    सदा रहो रघुपति के दासा ॥</div>
+                    
+                    <div class="mantra-line">तुम्हरे भजन राम को पावै ।<br>
+                    जनम जनम के दुख बिसरावै ॥</div>
+                    
+                    <div class="mantra-line">अंतकाल रघुवरपुर जाई ।<br>
+                    जहाँ जन्म हरिभक्त कहाई ॥</div>
+                    
+                    <div class="mantra-line">और देवता चित्त ना धरई ।<br>
+                    हनुमत सेई सर्व सुख करई ॥</div>
+                    
+                    <div class="mantra-line">संकट कटै मिटै सब पीरा ।<br>
+                    जो सुमिरै हनुमत बलबीरा ॥</div>
+                    
+                    <div class="mantra-line">जै जै जै हनुमान गुसाईँ ।<br>
+                    कृपा करहु गुरु देव की नाई ॥</div>
+                    
+                    <div class="mantra-line">जो सत बार पाठ कर कोई ।<br>
+                    छूटहि बंदि महा सुख होई ॥</div>
+                    
+                    <div class="mantra-line">जो यह पढ़े हनुमान चालीसा ।<br>
+                    होय सिद्ध साखी गौरीसा ॥</div>
+                    
+                    <div class="mantra-line double-line">तुलसीदास सदा हरि चेरा ।<br>
+                    कीजै नाथ हृदय मह डेरा ॥</div>
+                    
+                    <div class="section-title">दोहा</div>
+                    
+                    <div class="mantra-line double-line">पवन तनय संकट हरन, मंगल मूरति रूप ।<br>
+                    राम लखन सीता सहित, हृदय बसहु सुर भूप ॥</div>
+                    
+                    <div class="closing-section">
+                        <div class="closing-line">॥ सियावर रामचन्द्र की जय ॥</div>
+                        <div class="closing-line">॥ पवनसुत हनुमान की जय ॥</div>
+                        <div class="closing-line">॥ उमापति महादेव की जय ॥</div>
+                        <div class="closing-line">॥ बोलो रे भई सब सन्तन की जय ॥</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Benefits Section -->
+        <div class="mantra-container">
+            <div class="mantra-section">
+                <div class="mantra-title">हनुमान चालीसा पाठ के लाभ</div>
+                
+                <div class="benefits-content">
+                    <p>हनुमान चालीसा का नियमित पाठ एक शक्तिशाली आध्यात्मिक अभ्यास है जो मन, शरीर और आत्मा को गहन लाभ प्रदान करता है। जो भक्त ईमानदारी और भक्ति के साथ पाठ करते हैं, वे जीवन के विभिन्न पहलुओं में इसकी परिवर्तनकारी शक्ति का अनुभव करते हैं।</p>
+                    
+                    <div class="benefits-grid">
+                        <div class="benefit-category">
+                            <h3><i class="fas fa-shield-alt"></i> सुरक्षा और शक्ति</h3>
+                            <ul>
+                                <li>नकारात्मक ऊर्जाओं और बुरी शक्तियों के खिलाफ एक सुरक्षात्मक ढाल बनाता है</li>
+                                <li>डर दूर करता है, साहस बढ़ाता है और आंतरिक शक्ति को बढ़ावा देता है</li>
+                                <li>चुनौतीपूर्ण समय के दौरान दिव्य सुरक्षा प्रदान करता है</li>
+                                <li>अशुभ ग्रहीय प्रभावों और काले जादू से बचाता है</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="benefit-category">
+                            <h3><i class="fas fa-brain"></i> मानसिक और भावनात्मक कल्याण</h3>
+                            <ul>
+                                <li>तनाव, चिंता और अवसाद को कम करता है</li>
+                                <li>फोकस, एकाग्रता और मानसिक स्पष्टता में सुधार करता है</li>
+                                <li>स्मृति और संज्ञानात्मक क्षमताओं को बढ़ाता है</li>
+                                <li>भावनात्मक संतुलन और आंतरिक शांति को बढ़ावा देता है</li>
+                                <li>बुरे सपनों पर काबू पाने और आरामदायक नींद को बढ़ावा देने में मदद करता है</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="benefit-category">
+                            <h3><i class="fas fa-heart"></i> आध्यात्मिक विकास</h3>
+                            <ul>
+                                <li>पिछले कर्मों और आध्यात्मिक अशुद्धियों को साफ करता है</li>
+                                <li>दिव्य के साथ भक्ति और जुड़ाव को गहरा करता है</li>
+                                <li>जीवन शक्ति ऊर्जा और आध्यात्मिक शक्ति को बढ़ाता है</li>
+                                <li>आध्यात्मिक मार्ग पर बाधाओं को दूर करने में मदद करता है</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="benefit-category">
+                            <h3><i class="fas fa-dumbbell"></i> शारीरिक और व्यावहारिक लाभ</h3>
+                            <ul>
+                                <li>समग्र स्वास्थ्य और जीवन शक्ति में सुधार करता है</li>
+                                <li>शारीरिक सहनशक्ति और बीमारी के प्रति प्रतिरोधक क्षमता बढ़ाता है</li>
+                                <li>काम और व्यक्तिगत जीवन में बाधाओं को दूर करने में मदद करता है</li>
+                                <li>प्रयासों और प्रतियोगिताओं में सफलता लाता है</li>
+                                <li>रिश्तों को मजबूत करता है और सद्भाव को बढ़ावा देता है</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="chanting-tips">
+                        <h3>अधिकतम लाभ के लिए</h3>
+                        <div class="tips-grid">
+                            <div class="tip">
+                                <h4><i class="far fa-clock"></i> पाठ का सर्वोत्तम समय</h4>
+                                <p>ब्रह्म मुहूर्त (सुबह ४:००–६:०० बजे) या शाम। मंगलवार और शनिवार विशेष रूप से शुभ हैं।</p>
+                            </div>
+                            <div class="tip">
+                                <h4><i class="fas fa-spa"></i> तैयारी</h4>
+                                <p>स्नान करें, साफ कपड़े पहनें और पूर्व या उत्तर की ओर मुख करके एक शांत स्थान पर बैठें।</p>
+                            </div>
+                            <div class="tip">
+                                <h4><i class="fas fa-heart"></i> मानसिकता</h4>
+                                <p>भावना और स्पष्टता के साथ पाठ करें, अर्थ पर ध्यान केंद्रित करें। पूर्णता से अधिक निरंतरता महत्वपूर्ण है।</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="seo-note">
+                        <p><strong>आध्यात्मिक नोट:</strong> हनुमान चालीसा की वास्तविक शक्ति नियमित अभ्यास और ईमानदार भक्ति के माध्यम से प्रकट होती है। दैनिक पाठ के कुछ मिनट भी आपके जीवन में महत्वपूर्ण सकारात्मक परिवर्तन ला सकते हैं।</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Traditional Offerings Section -->
+        <div class="mantra-container">
+            <div class="mantra-section">
+                <div class="mantra-title">भगवान हनुमान को पारंपरिक भेंट</div>
+                
+                <div class="benefits-content">
+                    <p>भगवान हनुमान को पवित्र भेंट अर्पित करने से आपका भक्ति संबंध गहरा होता है और दिव्य आशीर्वाद आमंत्रित होता है। ये पारंपरिक वस्तुएं गहन आध्यात्मिक महत्व रखती हैं और बजरंगबली को उनकी शुद्धता और प्रतीकात्मक अर्थ के लिए प्रिय हैं।</p>
+                    
+                    <div class="offerings-grid">
+                        <div class="offering-category">
+                            <h3><i class="fas fa-fire"></i> पवित्र दीये और दीपक</h3>
+                            <ul>
+                                <li class="offering-item">
+                                    <strong>सरसों के तेल का दीया</strong>
+                                    <div class="offering-significance">नकारात्मक ऊर्जाओं को दूर करता है और बाधाओं को हटाता है</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>शुद्ध घी का दीपक</strong>
+                                    <div class="offering-significance">दिव्य आशीर्वाद और आध्यात्मिक प्रकाश आकर्षित करता है</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>चार मुख वाला दीया</strong>
+                                    <div class="offering-significance">सभी दिशाओं में सुरक्षा प्रदान करता है</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>अखंड दीया (अनन्त ज्योति)</strong>
+                                    <div class="offering-significance">त्योहारों के दौरान निरंतर जलने वाला दीया अटूट दिव्य उपस्थिति के लिए</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>घी के साथ मिट्टी का दीया</strong>
+                                    <div class="offering-significance">शुद्धता, अंधकार पर प्रकाश की जीत का प्रतीक है</div>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="offering-category">
+                            <h3><i class="fas fa-utensils"></i> भोग और प्रसाद भेंट</h3>
+                            <ul>
+                                <li class="offering-item">
+                                    <strong>बूंदी के लड्डू</strong>
+                                    <div class="offering-significance">हनुमान जी की पसंदीदा मीठी भेंट</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>बेसन के लड्डू</strong>
+                                    <div class="offering-significance">मंगलवार को चढ़ाने पर विशेष रूप से शुभ</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>गुड़-चना</strong>
+                                    <div class="offering-significance">त्वरित आशीर्वाद और ऊर्जा के लिए भुने चने के साथ गुड़</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>इमरती/जलेबी</strong>
+                                    <div class="offering-significance">मीठी भेंट जो हनुमान जी को प्रसन्न करती है</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>पंचामृत</strong>
+                                    <div class="offering-significance">दूध, दही, शहद, घी और चीनी का पवित्र मिश्रण शुद्धता के लिए</div>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="offering-category">
+                            <h3><i class="fas fa-leaf"></i> पवित्र वस्तुएं और फूल</h3>
+                            <ul>
+                                <li class="offering-item">
+                                    <strong>सिंदूर</strong>
+                                    <div class="offering-significance">शक्ति, भक्ति और सुरक्षा का प्रतिनिधित्व करता है</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>लाल फूल</strong>
+                                    <div class="offering-significance">विशेष रूप से गुड़हल और लाल गुलदाउदी</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>तुलसी के पत्ते</strong>
+                                    <div class="offering-significance">शुद्धता और श्रद्धा के लिए पवित्र तुलसी</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>रोली (पवित्र लाल पाउडर)</strong>
+                                    <div class="offering-significance">तिलक के लिए उपयोग किया जाता है, भक्ति का प्रतीक</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>धूप</strong>
+                                    <div class="offering-significance">वातावरण को शुद्ध करता है और देवताओं को प्रसन्न करता है</div>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="offering-category">
+                            <h3><i class="fas fa-gift"></i> विशेष और शुभ भेंट</h3>
+                            <ul>
+                                <li class="offering-item">
+                                    <strong>कुबेर दीया</strong>
+                                    <div class="offering-significance">वित्तीय वृद्धि और समृद्धि के लिए भगवान कुबेर का सम्मान करने के लिए जलाया जाता है</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>गणेश दीया</strong>
+                                    <div class="offering-significance">सफलता और बाधा निवारण के लिए आशीर्वाद मांगता है</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>केले</strong>
+                                    <div class="offering-significance">सरल, पवित्र फल भेंट</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>केसरी भात</strong>
+                                    <div class="offering-significance">विशेष अवसरों के लिए मीठा केसरिया चावल</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>नारियल</strong>
+                                    <div class="offering-significance">पूर्णता और शुद्धता का प्रतीक है</div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="ritual-guide">
+                        <h3>भेंट के लिए पवित्र अनुष्ठान मार्गदर्शिका</h3>
+                        <div class="guide-grid">
+                            <div class="guide-step">
+                                <h4><i class="fas fa-hands"></i> तैयारी और शुद्धता</h4>
+                                <p>भेंट अर्पित करने से पहले स्नान करें और साफ कपड़े पहनें। सुनिश्चित करें कि पूजा क्षेत्र साफ और पवित्र है। अधिकतम आध्यात्मिक लाभ के लिए पूर्व या उत्तर की ओर मुख करके भेंट अर्पित करें।</p>
+                            </div>
+                            <div class="guide-step">
+                                <h4><i class="far fa-calendar-alt"></i> शुभ समय</h4>
+                                <p>मंगलवार और शनिवार हनुमान पूजा के लिए सबसे शक्तिशाली हैं। सुबह जल्दी (ब्रह्म मुहूर्त) या शाम को पूजा का समय आदर्श है। हनुमान जयंती और भगवान हनुमान को समर्पित अन्य त्योहार विशेष रूप से प्रभावशाली हैं।</p>
+                            </div>
+                            <div class="guide-step">
+                                <h4><i class="fas fa-heart"></i> आध्यात्मिक मानसिकता</h4>
+                                <p>उम्मीद के बजाय ईमानदार भक्ति के साथ अर्पित करें। भेंट अर्पित करते समय "ऊँ हनुमते नमः" या हनुमान चालीसा का जाप करें। इरादे की शुद्धता हनुमान जी के लिए सबसे महत्वपूर्ण है, जो भौतिक मूल्य से ऊपर भक्ति को महत्व देते हैं।</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="seo-note">
+                        <p><strong>भक्ति अंतर्दृष्टि:</strong> दीया जलाने का आध्यात्मिक महत्व केवल अनुष्ठान से परे है - यह अंधकार पर प्रकाश की जीत, अज्ञान पर ज्ञान और बुराई पर अच्छाई का प्रतिनिधित्व करता है। वास्तविक भक्ति के साथ की गई प्रत्येक भेंट सकारात्मक ऊर्जा बनाती है, परिवेश को शुद्ध करती है और आपके भगवान हनुमान के साथ संबंध को मजबूत करती है, जो निस्वार्थ सेवा और अटूट भक्ति के अवतार हैं।</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-bottom">
+            <p>© 2023 पवित्र मंत्र पोर्टल। सर्वाधिकार सुरक्षित।</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        
+        // Close menu when clicking outside on mobile
+        document.addEventListener('click', (e) => {
+            if (window.innerWidth <= 950 && 
+                !e.target.closest('.nav-menu') && 
+                !e.target.closest('.hamburger')) {
+                navMenu.classList.remove('active');
+            }
+        });
+
+        // Search functionality
+        const searchInput = document.querySelector('.search-input');
+        const searchBtn = document.querySelector('.search-btn');
+
+        function performSearch() {
+            const searchTerm = searchInput.value.trim();
+            if (searchTerm) {
+                alert(`खोज रहे हैं: ${searchTerm}`);
+                // In a real implementation, you would redirect to search results
+                // window.location.href = `search.html?q=${encodeURIComponent(searchTerm)}`;
+            }
+        }
+
+        searchBtn.addEventListener('click', performSearch);
+        searchInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                performSearch();
+            }
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.padding = '0 20px';
+                navbar.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.1)';
+            } else {
+                navbar.style.padding = '0 20px';
+                navbar.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
+            }
+        });
+    </script>
+
+    <!-- ATTENTION !!-->
+<!-- Enhanced search with real-time suggestions -->
+<style>
+  /* Search suggestions dropdown styles */
+  .search-suggestions {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    max-height: 300px;
+    overflow-y: auto;
+    z-index: 1000;
+    display: none;
+    margin-top: 5px;
+  }
+
+  .search-suggestion-item {
+    padding: 12px 20px;
+    cursor: pointer;
+    border-bottom: 1px solid #f0f0f0;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .search-suggestion-item:hover {
+    background-color: #fef7ed;
+    color: var(--primary);
+  }
+
+  .search-suggestion-item:last-child {
+    border-bottom: none;
+  }
+
+  .search-suggestion-item i {
+    color: var(--primary);
+    font-size: 0.9rem;
+  }
+
+  .search-suggestion-text {
+    flex: 1;
+  }
+
+  .search-container {
+    position: relative;
+  }
+
+  /* Mobile adjustments */
+  @media screen and (max-width: 950px) {
+    .search-suggestions {
+      position: relative;
+      margin-top: 10px;
+      border-radius: 12px;
+    }
+  }
+</style>
+
+<script>
+// List of mantras for this specific language (English example)
+const mantras = [
+  { title: "हनुमान चालीसा", url: "hindi-hanuman-chalisa.html", icon: "" },
+  { title: "गायत्री मंत्र", url: "hindi-gayatri-mantra.html", icon: "" },
+  { title: "शिव तांडव स्तोत्र", url: "hindi-shiva-tandav-stotram.html", icon: "" },
+  { title: "विष्णु सहस्रनाम", url: "hindi-vishnu-sahasranama.html", icon: "" },
+  { title: "लक्ष्मी मंत्र", url: "hindi-lakshmi-mantra.html", icon: "" },
+  { title: "श्री दुर्गा स्तुति", url: "hindi-shri-durga-stuti.html", icon: "" },
+  { title: "गणेश मंत्र", url: "hindi-ganesh-mantra.html", icon: "" }
+];
+
+// Use different variable names to avoid conflicts
+const mantraSearchInput = document.querySelector('.search-input');
+const mantraSearchBtn = document.querySelector('.search-btn');
+const searchContainer = document.querySelector('.search-container');
+
+// Create and append suggestions dropdown
+const suggestionsDropdown = document.createElement('div');
+suggestionsDropdown.className = 'search-suggestions';
+searchContainer.appendChild(suggestionsDropdown);
+
+// Function to show suggestions
+function showMantraSuggestions(query) {
+  const filteredMantras = mantras.filter(mantra => 
+    mantra.title.toLowerCase().includes(query.toLowerCase())
+  );
+
+  suggestionsDropdown.innerHTML = '';
+
+  if (filteredMantras.length === 0 && query.length > 0) {
+    const noResults = document.createElement('div');
+    noResults.className = 'search-suggestion-item';
+    noResults.innerHTML = `
+      <i class="fas fa-search"></i>
+      <span class="search-suggestion-text">No mantras found for "${query}"</span>
+    `;
+    suggestionsDropdown.appendChild(noResults);
+  } else {
+    filteredMantras.forEach(mantra => {
+      const suggestionItem = document.createElement('div');
+      suggestionItem.className = 'search-suggestion-item';
+      suggestionItem.innerHTML = `
+        <span>${mantra.icon}</span>
+        <span class="search-suggestion-text">${mantra.title}</span>
+        <i class="fas fa-arrow-right"></i>
+      `;
+      
+      suggestionItem.addEventListener('click', () => {
+        window.location.href = mantra.url;
+      });
+      
+      suggestionsDropdown.appendChild(suggestionItem);
+    });
+  }
+
+  // Show dropdown if there are results or search query exists
+  if (query.length > 0) {
+    suggestionsDropdown.style.display = 'block';
+  } else {
+    suggestionsDropdown.style.display = 'none';
+  }
+}
+
+// Event listeners for real-time suggestions
+mantraSearchInput.addEventListener('input', function() {
+  showMantraSuggestions(this.value);
+});
+
+mantraSearchInput.addEventListener('focus', function() {
+  if (this.value.length > 0) {
+    showMantraSuggestions(this.value);
+  }
+});
+
+// Hide suggestions when clicking outside
+document.addEventListener('click', function(e) {
+  if (!searchContainer.contains(e.target)) {
+    suggestionsDropdown.style.display = 'none';
+  }
+});
+
+// Override the existing performSearch function
+window.performSearch = function() {
+  const query = mantraSearchInput.value.toLowerCase().trim();
+  
+  if (!query) {
+    alert("Please enter a mantra name to search");
+    return;
+  }
+  
+  const result = mantras.find(m => m.title.toLowerCase().includes(query));
+
+  if(result) {
+    window.location.href = result.url;
+  } else {
+    alert(`No mantra found for "${query}"! Try: Hanuman Chalisa, Gayatri Mantra, etc.`);
+  }
+};
+
+// Handle Enter key
+mantraSearchInput.addEventListener('keypress', function(e) {
+  if (e.key === 'Enter') {
+    window.performSearch();
+  }
+});
+
+// Handle clicking on search button
+mantraSearchBtn.addEventListener('click', function() {
+  window.performSearch();
+});
+</script>
+</body>
+</html>
