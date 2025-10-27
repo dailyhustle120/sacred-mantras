@@ -1,0 +1,1291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hanuman Chalisa - Sacred Mantras Portal</title>
+    <meta name="description" content="Complete Hanuman Chalisa mantra text in original Sanskrit/Hindi with benefits and traditional offerings to Lord Hanuman">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600&family=Open+Sans:wght@400;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #d97706;
+            --primary-dark: #b45309;
+            --primary-light: #fbbf24;
+            --accent: #7c3aed;
+            --text: #1f2937;
+            --text-light: #6b7280;
+            --bg: #fef7ed;
+            --card-bg: #ffffff;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.7;
+            background-color: var(--bg);
+            color: var(--text);
+            background-image: radial-gradient(#fbbf24 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            color: var(--primary-dark);
+        }
+
+        /* Navbar Styles */
+        .navbar {
+            position: sticky;
+            top: 0;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow);
+            z-index: 1000;
+            padding: 0 20px;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.8rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .logo-icon {
+            margin-right: 10px;
+            font-size: 2.2rem;
+            filter: drop-shadow(0 2px 4px rgba(217, 119, 6, 0.3));
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .nav-item {
+            position: relative;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 500;
+            padding: 10px 0;
+            transition: color 0.3s;
+            display: flex;
+            align-items: center;
+            position: relative;
+        }
+
+        .nav-link:hover {
+            color: var(--primary);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--primary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Search Bar */
+        .search-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .search-box {
+            display: flex;
+            align-items: center;
+            background: #f5f5f5;
+            border-radius: 50px;
+            padding: 8px 16px;
+            transition: all 0.3s;
+            border: 1px solid transparent;
+        }
+
+        .search-box:focus-within {
+            background: #fff;
+            box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.1);
+            border-color: var(--primary-light);
+        }
+
+        .search-input {
+            border: none;
+            background: transparent;
+            outline: none;
+            width: 180px;
+            padding: 4px 8px;
+            font-family: 'Open Sans', sans-serif;
+        }
+
+        .search-btn {
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            font-family: 'Open Sans', sans-serif;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            white-space: nowrap;
+        }
+
+        .search-btn:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.2);
+        }
+
+        /* Hamburger Menu */
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: #333;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #fef7ed 0%, #fffbeb 100%);
+            padding: 60px 20px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23fbbf24' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E");
+            opacity: 0.5;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: var(--primary-dark);
+            line-height: 1.2;
+        }
+
+        /* Main Content */
+        .content {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .mantra-container {
+            background: white;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            margin-bottom: 40px;
+        }
+
+        .mantra-section {
+            padding: 30px;
+        }
+
+        .mantra-title {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 25px;
+            color: var(--primary-dark);
+            font-weight: 600;
+        }
+
+        .section-title {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            font-size: 1.5rem;
+            margin: 30px 0 15px;
+            color: var(--primary-dark);
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .section-title:first-child {
+            margin-top: 0;
+        }
+
+        /* Mantra Text Styling - Exact spacing from reference site */
+        .mantra-text {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            font-size: 1.8rem;
+            line-height: 1.4;
+            color: var(--text);
+            text-align: center;
+        }
+
+        .mantra-line {
+            margin-bottom: 15px;
+            padding: 5px 0;
+        }
+
+        .mantra-line:last-child {
+            margin-bottom: 0;
+        }
+
+        .double-line {
+            margin-bottom: 25px;
+        }
+
+        .closing-section {
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .closing-line {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        /* Benefits Section Styles */
+        .benefits-content {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        .benefits-content p {
+            margin-bottom: 25px;
+            font-size: 1.1rem;
+            text-align: center;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 35px 0;
+        }
+
+        .benefit-category {
+            background: var(--bg);
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary);
+        }
+
+        .benefit-category h3 {
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .benefit-category ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .benefit-category li {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+            font-size: 0.95rem;
+        }
+
+        .benefit-category li:before {
+            content: "•";
+            color: var(--primary);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .chanting-tips {
+            background: linear-gradient(135deg, #fef7ed 0%, #fffbeb 100%);
+            padding: 25px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+
+        .chanting-tips h3 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: var(--primary-dark);
+        }
+
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .tip {
+            text-align: center;
+        }
+
+        .tip h4 {
+            color: var(--primary-dark);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-size: 1.1rem;
+        }
+
+        .tip p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        .seo-note {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid var(--primary-light);
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        /* Offerings Section Styles */
+        .offerings-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 35px 0;
+        }
+
+        .offering-category {
+            background: var(--bg);
+            padding: 25px;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary);
+            transition: transform 0.3s ease;
+        }
+
+        .offering-category:hover {
+            transform: translateY(-5px);
+        }
+
+        .offering-category h3 {
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .offering-category ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .offering-category li {
+            margin-bottom: 12px;
+            padding-left: 20px;
+            position: relative;
+            font-size: 1rem;
+        }
+
+        .offering-category li:before {
+            content: "•";
+            color: var(--primary);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .offering-item {
+            margin-bottom: 15px;
+        }
+
+        .offering-item strong {
+            color: var(--primary-dark);
+        }
+
+        .offering-significance {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-top: 5px;
+            font-style: italic;
+        }
+
+        .ritual-guide {
+            background: linear-gradient(135deg, #fef7ed 0%, #fffbeb 100%);
+            padding: 30px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+
+        .ritual-guide h3 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: var(--primary-dark);
+        }
+
+        .guide-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .guide-step {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .guide-step h4 {
+            color: var(--primary-dark);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-size: 1.1rem;
+        }
+
+        .guide-step p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1f2937;
+            color: white;
+            padding: 20px;
+            margin-top: 80px;
+            text-align: center;
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 0 auto;
+            color: #9ca3af;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Styles */
+        @media screen and (max-width: 950px) {
+            .hamburger {
+                display: block;
+            }
+
+            .nav-menu {
+                position: fixed;
+                left: -100%;
+                top: 80px;
+                flex-direction: column;
+                background-color: white;
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+                padding: 20px 0;
+                gap: 0;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-item {
+                margin: 15px 0;
+                width: 100%;
+            }
+
+            .search-container {
+                margin-top: 15px;
+                width: 100%;
+                justify-content: center;
+                flex-direction: column;
+            }
+
+            .search-box {
+                width: 100%;
+                margin-bottom: 10px;
+            }
+
+            .search-input {
+                width: 100%;
+            }
+
+            .search-btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .mantra-section {
+                padding: 25px;
+            }
+
+            .mantra-text {
+                font-size: 1.5rem;
+            }
+
+            .mantra-title {
+                font-size: 1.8rem;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .mantra-info {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .benefits-grid, .offerings-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .tips-grid, .guide-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .benefit-category, .offering-category {
+                padding: 15px;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .content {
+                padding: 0 15px;
+            }
+            
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .nav-container {
+                padding: 0 15px;
+            }
+            
+            .navbar {
+                padding: 0 15px;
+            }
+            
+            .mantra-section {
+                padding: 20px 15px;
+            }
+            
+            .mantra-text {
+                font-size: 1.3rem;
+            }
+            
+            .mantra-title {
+                font-size: 1.6rem;
+            }
+            
+            .closing-line {
+                font-size: 1.4rem;
+            }
+            
+            .search-btn {
+                padding: 8px 16px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🕉️</span>
+                Sacred Mantras Portal
+            </a>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="languages.html" class="nav-link">Languages</a>
+                </li>
+                <li class="nav-item">
+                    <a href="disclaimer.html" class="nav-link">Disclaimer</a>
+                </li>
+                <li class="nav-item">
+                    <a href="privacypolicy.html" class="nav-link">Privacy Policy</a>
+                </li>
+                <li class="nav-item">
+                    <div class="search-container">
+                        <div class="search-box">
+                            <input type="text" class="search-input" placeholder="Search mantras...">
+                        </div>
+                        <button class="search-btn">
+                            <i class="fas fa-search"></i> Search
+                        </button>
+                    </div>
+                </li>
+            </ul>
+            
+            <button class="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Hanuman Chalisa  <br>
+            श्री हनुमान चालीसा</h1>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="content">
+        <div class="mantra-container">
+            <div class="mantra-section">
+                
+                
+                <div class="mantra-text">
+                    <div class="section-title">दोहा</div>
+                    
+                    <div class="mantra-line double-line">श्रीगुरु चरन सरोज रज निज मनु मुकुरु सुधारि । <br>
+                    बरनउँ रघुबर बिमल जसु जो दायकु फल चारि ॥</div>
+                    
+                    <div class="mantra-line double-line">बुद्धिहीन तनु जानिके, सुमिरौं पवन कुमार ।<br>
+                    बल बुधि विद्या देहु मोहि, हरहु कलेश विकार ॥</div>
+                    
+                    <div class="section-title">चौपाई</div>
+                    
+                    <div class="mantra-line">जय हनुमान ज्ञान गुन सागर ।<br>
+                    जय कपीस तिहुँ लोक उजागर ॥</div>
+                    
+                    <div class="mantra-line">राम दूत अतुलित बल धामा ।<br>
+                    अंजनि पुत्र पवनसुत नामा ॥</div>
+                    
+                    <div class="mantra-line">महाबीर बिक्रम बजरंगी ।<br>
+                    कुमति निवार सुमति के संगी ॥</div>
+                    
+                    <div class="mantra-line">कंचन बरन बिराज सुबेसा ।<br>
+                    कानन कुंडल कुँचित केसा ॥</div>
+                    
+                    <div class="mantra-line">हाथ बज्र अरु ध्वजा बिराजे ।<br>
+                    काँधे मूँज जनेऊ साजे ॥</div>
+                    
+                    <div class="mantra-line">शंकर सुवन केसरी नंदन ।<br>
+                    तेज प्रताप महा जगवंदन ॥</div>
+                    
+                    <div class="mantra-line">विद्यावान गुनी अति चातुर ।<br>
+                    राम काज करिबे को आतुर ॥</div>
+                    
+                    <div class="mantra-line">प्रभु चरित्र सुनिबे को रसिया ।<br>
+                    राम लखन सीता मनबसिया ॥</div>
+                    
+                    <div class="mantra-line">सूक्ष्म रूप धरि सियहि दिखावा ।<br>
+                    विकट रूप धरि लंक जरावा ॥</div>
+                    
+                    <div class="mantra-line">भीम रूप धरि असुर सँहारे ।<br>
+                    रामचंद्र के काज सवाँरे ॥</div>
+                    
+                    <div class="mantra-line">लाय सजीवन लखन जियाए ।<br>
+                    श्री रघुबीर हरषि उर लाए ॥</div>
+                    
+                    <div class="mantra-line">रघुपति कीन्ही बहुत बड़ाई ।<br>
+                    तुम मम प्रिय भरत-हि सम भाई ॥</div>
+                    
+                    <div class="mantra-line">सहस बदन तुम्हरो जस गावै ।<br>
+                    अस कहि श्रीपति कंठ लगावै ॥</div>
+                    
+                    <div class="mantra-line">सनकादिक ब्रह्मादि मुनीसा ।<br>
+                    नारद सारद सहित अहीसा ॥</div>
+                    
+                    <div class="mantra-line">जम कुबेर दिगपाल जहाँ ते ।<br>
+                    कवि कोविद कहि सके कहाँ ते ॥</div>
+                    
+                    <div class="mantra-line">तुम उपकार सुग्रीवहि कीन्हा ।<br>
+                    राम मिलाय राज पद दीन्हा ॥</div>
+                    
+                    <div class="mantra-line">तुम्हरो मंत्र बिभीषण माना ।<br>
+                    लंकेश्वर भये सब जग जाना ॥</div>
+                    
+                    <div class="mantra-line">जुग सहस्त्र जोजन पर भानू ।<br>
+                    लिल्यो ताहि मधुर फ़ल जानू ॥</div>
+                    
+                    <div class="mantra-line">प्रभु मुद्रिकa मेलि मुख माही ।<br>
+                    जलधि लाँघि गए अचरज नाही ॥</div>
+                    
+                    <div class="mantra-line">दुर्गम काज जगत के जेते ।<br>
+                    सुगम अनुग्रह तुम्हरे तेते ॥</div>
+                    
+                    <div class="mantra-line">राम दुआरे तुम रखवारे ।<br>
+                    होत ना आज्ञा बिनु पैसारे ॥</div>
+                    
+                    <div class="mantra-line">सब सुख लहैं तुम्हारी सरना ।<br>
+                    तुम रक्षक काहु को डरना ॥</div>
+                    
+                    <div class="mantra-line">आपन तेज सम्हारो आपै ।<br>
+                    तीनों लोक हाँक तै कापै ॥</div>
+                    
+                    <div class="mantra-line">भूत पिशाच निकट नहि आवै ।<br>
+                    महावीर जब नाम सुनावै ॥</div>
+                    
+                    <div class="mantra-line">नासै रोग हरे सब पीरा ।<br>
+                    जपत निरंतर हनुमत बीरा ॥</div>
+                    
+                    <div class="mantra-line">संकट तै हनुमान छुडावै ।<br>
+                    मन क्रम वचन ध्यान जो लावै ॥</div>
+                    
+                    <div class="mantra-line">सब पर राम तपस्वी राजा ।<br>
+                    तिनके काज सकल तुम साजा ॥</div>
+                    
+                    <div class="mantra-line">और मनोरथ जो कोई लावै ।<br>
+                    सोई अमित जीवन फल पावै ॥</div>
+                    
+                    <div class="mantra-line">चारों जुग परताप तुम्हारा ।<br>
+                    है परसिद्ध जगत उजियारा ॥</div>
+                    
+                    <div class="mantra-line">साधु संत के तुम रखवारे ।<br>
+                    असुर निकंदन राम दुलारे ॥</div>
+                    
+                    <div class="mantra-line">अष्ट सिद्धि नौ निधि के दाता ।<br>
+                    अस बर दीन जानकी माता ॥</div>
+                    
+                    <div class="mantra-line">राम रसायन तुम्हरे पासा ।<br>
+                    सदा रहo रघुपति के दासा ॥</div>
+                    
+                    <div class="mantra-line">तुम्हरे भजन राम को पावै ।<br>
+                    जनम जनम के दुख बिसरावै ॥</div>
+                    
+                    <div class="mantra-line">अंतकाल रघुवरपुर जाई ।<br>
+                    जहाँ जन्म हरिभक्त कहाई ॥</div>
+                    
+                    <div class="mantra-line">और देवता चित्त ना धरई ।<br>
+                    हनुमत सेई सर्व सुख करई ॥</div>
+                    
+                    <div class="mantra-line">संकट कटै मिटै सब पीरा ।<br>
+                    जो सुमिरै हनुमत बलबीरा ॥</div>
+                    
+                    <div class="mantra-line">जै जै जै हनुमान गुसाईँ ।<br>
+                    कृपा करहु गुरु देव की नाई ॥</div>
+                    
+                    <div class="mantra-line">जो सत बार पाठ कर कोई ।<br>
+                    छूटहि बंदि महा सुख होई ॥</div>
+                    
+                    <div class="mantra-line">जो यह पढ़े हनुमान चालीसा ।<br>
+                    होय सिद्ध साखी गौरीसा ॥</div>
+                    
+                    <div class="mantra-line double-line">तुलसीदास सदा हरि चेरा ।<br>
+                    कीजै नाथ हृदय मह डेरा ॥</div>
+                    
+                    <div class="section-title">दोहा</div>
+                    
+                    <div class="mantra-line double-line">पवन तनय संकट हरन, मंगल मूरति रूप ।<br>
+                    राम लखन सीता सहित, हृदय बसहु सुर भूप ॥</div>
+                    
+                    <div class="closing-section">
+                        <div class="closing-line">॥ सियावर रामचन्द्र की जय ॥</div>
+                        <div class="closing-line">॥ पवनसुत हनुमान की जय ॥</div>
+                        <div class="closing-line">॥ उमापति महादेव की जय ॥</div>
+                        <div class="closing-line">॥ बोलो रे भई सब सन्तन की जय ॥</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Benefits Section -->
+        <div class="mantra-container">
+            <div class="mantra-section">
+                <div class="mantra-title">Benefits of Chanting Hanuman Chalisa</div>
+                
+                <div class="benefits-content">
+                    <p>Regular recitation of the Hanuman Chalisa is a powerful spiritual practice that brings profound benefits to the mind, body, and soul. Devotees who chant with sincerity and devotion experience its transformative power in various aspects of life.</p>
+                    
+                    <div class="benefits-grid">
+                        <div class="benefit-category">
+                            <h3><i class="fas fa-shield-alt"></i> Protection & Strength</h3>
+                            <ul>
+                                <li>Creates a protective shield against negative energies and evil forces</li>
+                                <li>Removes fear, boosts courage, and promotes inner strength</li>
+                                <li>Provides divine protection during challenging times</li>
+                                <li>Guards against malefic planetary influences and black magic</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="benefit-category">
+                            <h3><i class="fas fa-brain"></i> Mental & Emotional Well-being</h3>
+                            <ul>
+                                <li>Reduces stress, anxiety, and depression</li>
+                                <li>Improves focus, concentration, and mental clarity</li>
+                                <li>Enhances memory and cognitive abilities</li>
+                                <li>Promotes emotional balance and inner peace</li>
+                                <li>Helps overcome nightmares and promotes restful sleep</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="benefit-category">
+                            <h3><i class="fas fa-heart"></i> Spiritual Growth</h3>
+                            <ul>
+                                <li>Cleanses past karma and spiritual impurities</li>
+                                <li>Deepens devotion and connection with the divine</li>
+                                <li>Increases life force energy and spiritual power</li>
+                                <li>Helps overcome obstacles on the spiritual path</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="benefit-category">
+                            <h3><i class="fas fa-dumbbell"></i> Physical & Practical Benefits</h3>
+                            <ul>
+                                <li>Improves overall health and vitality</li>
+                                <li>Increases physical stamina and resistance to illness</li>
+                                <li>Helps remove obstacles in work and personal life</li>
+                                <li>Brings success in endeavors and competitions</li>
+                                <li>Strengthens relationships and fosters harmony</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="chanting-tips">
+                        <h3>For Maximum Benefits</h3>
+                        <div class="tips-grid">
+                            <div class="tip">
+                                <h4><i class="far fa-clock"></i> Best Time to Chant</h4>
+                                <p>Brahma Muhurta (4:00-6:00 AM) or evening. Tuesdays and Saturdays are especially auspicious.</p>
+                            </div>
+                            <div class="tip">
+                                <h4><i class="fas fa-spa"></i> Preparation</h4>
+                                <p>Take a bath, wear clean clothes, and sit in a quiet space facing East or North.</p>
+                            </div>
+                            <div class="tip">
+                                <h4><i class="fas fa-heart"></i> Mindset</h4>
+                                <p>Chant with devotion and clarity, focusing on the meaning. Consistency is more important than perfection.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="seo-note">
+                        <p><strong>Spiritual Note:</strong> The true power of Hanuman Chalisa manifests through regular practice and sincere devotion. Even a few minutes of daily recitation can bring significant positive changes to your life.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Traditional Offerings Section -->
+        <div class="mantra-container">
+            <div class="mantra-section">
+                <div class="mantra-title">Traditional Offerings to Lord Hanuman</div>
+                
+                <div class="benefits-content">
+                    <p>Making sacred offerings to Lord Hanuman deepens your devotional connection and invites divine blessings. These traditional items carry profound spiritual significance and are beloved by Bajrangbali for their purity and symbolic meaning.</p>
+                    
+                    <div class="offerings-grid">
+                        <div class="offering-category">
+                            <h3><i class="fas fa-fire"></i> Sacred Diyas & Lamps</h3>
+                            <ul>
+                                <li class="offering-item">
+                                    <strong>Mustard Oil Diya</strong>
+                                    <div class="offering-significance">Wards off negative energies and removes obstacles </div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>Pure Ghee Lamp</strong>
+                                    <div class="offering-significance">Attracts divine blessings and spiritual illumination </div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>Four-Faced Diya</strong>
+                                    <div class="offering-significance">Provides protection in all directions </div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>Akhand Diya (Eternal Flame)</strong>
+                                    <div class="offering-significance">Continuous lamp kept burning throughout festivals for unwavering divine presence </div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>Clay Diya with Ghee</strong>
+                                    <div class="offering-significance">Symbolizes purity, victory of light over darkness </div>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="offering-category">
+                            <h3><i class="fas fa-utensils"></i> Bhog & Prasad Offerings</h3>
+                            <ul>
+                                <li class="offering-item">
+                                    <strong>Boondi Ladoo</strong>
+                                    <div class="offering-significance">Hanuman Ji's favorite sweet offering</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>Besan Ladoo</strong>
+                                    <div class="offering-significance">Especially auspicious when offered on Tuesdays</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>Gud-Chana</strong>
+                                    <div class="offering-significance">Jaggery with roasted gram for quick blessings and energy</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>Imarti/Jalebi</strong>
+                                    <div class="offering-significance">Sweet offerings that please Hanuman Ji</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>Panchamrit</strong>
+                                    <div class="offering-significance">Sacred mixture of milk, curd, honey, ghee, and sugar for purity </div>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="offering-category">
+                            <h3><i class="fas fa-leaf"></i> Sacred Items & Flowers</h3>
+                            <ul>
+                                <li class="offering-item">
+                                    <strong>Sindoor (Vermilion)</strong>
+                                    <div class="offering-significance">Represents strength, devotion, and protection</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>Red Flowers</strong>
+                                    <div class="offering-significance">Especially hibiscus and red chrysanthemums</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>Tulsi Leaves</strong>
+                                    <div class="offering-significance">Sacred basil for purity and reverence </div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>Roli (Sacred Red Powder)</strong>
+                                    <div class="offering-significance">Used for tilak, symbolizing devotion</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>Incense (Dhoop)</strong>
+                                    <div class="offering-significance">Purifies the atmosphere and pleases the deities</div>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="offering-category">
+                            <h3><i class="fas fa-gift"></i> Special & Auspicious Offerings</h3>
+                            <ul>
+                                <li class="offering-item">
+                                    <strong>Kuber Diya</strong>
+                                    <div class="offering-significance">Lit to honor Lord Kubera for financial growth and prosperity </div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>Ganesha Diya</strong>
+                                    <div class="offering-significance">Seeks blessings for success and obstacle removal </div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>Bananas</strong>
+                                    <div class="offering-significance">Simple, sacred fruit offering</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>Kesari Bhaat</strong>
+                                    <div class="offering-significance">Sweet saffron rice for special occasions</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>Coconut</strong>
+                                    <div class="offering-significance">Symbolizes completeness and purity</div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="ritual-guide">
+                        <h3>Sacred Ritual Guide for Offerings</h3>
+                        <div class="guide-grid">
+                            <div class="guide-step">
+                                <h4><i class="fas fa-hands"></i> Preparation & Purity</h4>
+                                <p>Take a bath and wear clean clothes before making offerings. Ensure the puja area is clean and sanctified. Face East or North while offering for maximum spiritual benefit .</p>
+                            </div>
+                            <div class="guide-step">
+                                <h4><i class="far fa-calendar-alt"></i> Auspicious Timing</h4>
+                                <p>Tuesdays and Saturdays are most powerful for Hanuman worship. Early morning (Brahma Muhurta) or evening during puja time is ideal. Hanuman Jayanti and other festivals dedicated to Lord Hanuman are especially potent.</p>
+                            </div>
+                            <div class="guide-step">
+                                <h4><i class="fas fa-heart"></i> Spiritual Mindset</h4>
+                                <p>Offer with sincere devotion rather than expectation. Chant "Om Hanumate Namah" or Hanuman Chalisa while making offerings. The purity of intention matters most to Hanuman Ji, who values devotion above material worth.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="seo-note">
+                        <p><strong>Devotional Insight:</strong> The spiritual significance of lighting a diya extends beyond mere ritual - it represents the victory of light over darkness, knowledge over ignorance, and good over evil . Each offering made with genuine devotion creates positive energy, purifies the surroundings, and strengthens your connection with Lord Hanuman, the embodiment of selfless service and unwavering devotion.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-bottom">
+            <p>© 2023 Sacred Mantras Portal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        
+        // Close menu when clicking outside on mobile
+        document.addEventListener('click', (e) => {
+            if (window.innerWidth <= 950 && 
+                !e.target.closest('.nav-menu') && 
+                !e.target.closest('.hamburger')) {
+                navMenu.classList.remove('active');
+            }
+        });
+
+        // Search functionality
+        const searchInput = document.querySelector('.search-input');
+        const searchBtn = document.querySelector('.search-btn');
+
+        function performSearch() {
+            const searchTerm = searchInput.value.trim();
+            if (searchTerm) {
+                alert(`Searching for: ${searchTerm}`);
+                // In a real implementation, you would redirect to search results
+                // window.location.href = `search.html?q=${encodeURIComponent(searchTerm)}`;
+            }
+        }
+
+        searchBtn.addEventListener('click', performSearch);
+        searchInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                performSearch();
+            }
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.padding = '0 20px';
+                navbar.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.1)';
+            } else {
+                navbar.style.padding = '0 20px';
+                navbar.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
+            }
+        });
+    </script>
+
+    <!-- ATTENTION !!-->
+<!-- Enhanced search with real-time suggestions -->
+<style>
+  /* Search suggestions dropdown styles */
+  .search-suggestions {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    max-height: 300px;
+    overflow-y: auto;
+    z-index: 1000;
+    display: none;
+    margin-top: 5px;
+  }
+
+  .search-suggestion-item {
+    padding: 12px 20px;
+    cursor: pointer;
+    border-bottom: 1px solid #f0f0f0;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .search-suggestion-item:hover {
+    background-color: #fef7ed;
+    color: var(--primary);
+  }
+
+  .search-suggestion-item:last-child {
+    border-bottom: none;
+  }
+
+  .search-suggestion-item i {
+    color: var(--primary);
+    font-size: 0.9rem;
+  }
+
+  .search-suggestion-text {
+    flex: 1;
+  }
+
+  .search-container {
+    position: relative;
+  }
+
+  /* Mobile adjustments */
+  @media screen and (max-width: 950px) {
+    .search-suggestions {
+      position: relative;
+      margin-top: 10px;
+      border-radius: 12px;
+    }
+  }
+</style>
+
+<script>
+// List of mantras for this specific language (English example)
+const mantras = [
+  { title: "Hanuman Chalisa", url: "sanskrit-hanuman-chalisa.html", icon: "" },
+  { title: "Gayatri Mantra", url: "sanskrit-gayatri-mantra.html", icon: "" },
+  { title: "Shiva Tandav Stotram", url: "sanskrit-shiva-tandav-stotram.html", icon: "" },
+  { title: "Vishnu Sahasranama", url: "sanskrit-vishnu-sahasranama.html", icon: "" },
+  { title: "Lakshmi Mantra", url: "sanskrit-lakshmi-mantra.html", icon: "" },
+  { title: "Durga Stuti", url: "sanskrit-shri-durga-stuti.html", icon: "" },
+  { title: "Ganesh Mantra", url: "sanskrit-ganesh-mantra.html", icon: "" }
+];
+
+// Use different variable names to avoid conflicts
+const mantraSearchInput = document.querySelector('.search-input');
+const mantraSearchBtn = document.querySelector('.search-btn');
+const searchContainer = document.querySelector('.search-container');
+
+// Create and append suggestions dropdown
+const suggestionsDropdown = document.createElement('div');
+suggestionsDropdown.className = 'search-suggestions';
+searchContainer.appendChild(suggestionsDropdown);
+
+// Function to show suggestions
+function showMantraSuggestions(query) {
+  const filteredMantras = mantras.filter(mantra => 
+    mantra.title.toLowerCase().includes(query.toLowerCase())
+  );
+
+  suggestionsDropdown.innerHTML = '';
+
+  if (filteredMantras.length === 0 && query.length > 0) {
+    const noResults = document.createElement('div');
+    noResults.className = 'search-suggestion-item';
+    noResults.innerHTML = `
+      <i class="fas fa-search"></i>
+      <span class="search-suggestion-text">No mantras found for "${query}"</span>
+    `;
+    suggestionsDropdown.appendChild(noResults);
+  } else {
+    filteredMantras.forEach(mantra => {
+      const suggestionItem = document.createElement('div');
+      suggestionItem.className = 'search-suggestion-item';
+      suggestionItem.innerHTML = `
+        <span>${mantra.icon}</span>
+        <span class="search-suggestion-text">${mantra.title}</span>
+        <i class="fas fa-arrow-right"></i>
+      `;
+      
+      suggestionItem.addEventListener('click', () => {
+        window.location.href = mantra.url;
+      });
+      
+      suggestionsDropdown.appendChild(suggestionItem);
+    });
+  }
+
+  // Show dropdown if there are results or search query exists
+  if (query.length > 0) {
+    suggestionsDropdown.style.display = 'block';
+  } else {
+    suggestionsDropdown.style.display = 'none';
+  }
+}
+
+// Event listeners for real-time suggestions
+mantraSearchInput.addEventListener('input', function() {
+  showMantraSuggestions(this.value);
+});
+
+mantraSearchInput.addEventListener('focus', function() {
+  if (this.value.length > 0) {
+    showMantraSuggestions(this.value);
+  }
+});
+
+// Hide suggestions when clicking outside
+document.addEventListener('click', function(e) {
+  if (!searchContainer.contains(e.target)) {
+    suggestionsDropdown.style.display = 'none';
+  }
+});
+
+// Override the existing performSearch function
+window.performSearch = function() {
+  const query = mantraSearchInput.value.toLowerCase().trim();
+  
+  if (!query) {
+    alert("Please enter a mantra name to search");
+    return;
+  }
+  
+  const result = mantras.find(m => m.title.toLowerCase().includes(query));
+
+  if(result) {
+    window.location.href = result.url;
+  } else {
+    alert(`No mantra found for "${query}"! Try: Hanuman Chalisa, Gayatri Mantra, etc.`);
+  }
+};
+
+// Handle Enter key
+mantraSearchInput.addEventListener('keypress', function(e) {
+  if (e.key === 'Enter') {
+    window.performSearch();
+  }
+});
+
+// Handle clicking on search button
+mantraSearchBtn.addEventListener('click', function() {
+  window.performSearch();
+});
+</script>
+</body>
+</html>

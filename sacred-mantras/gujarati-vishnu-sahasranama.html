@@ -1,0 +1,1168 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>વિષ્ણુ સહસ્રનામ - પવિત્ર મંત્ર પોર્ટલ</title>
+    <meta name="description" content="મૂળ સંસ્કૃતમાં સંપૂર્ણ વિષ્ણુ સહસ્રનામ પાઠ, અંગ્રેજી અનુવાદ, આધ્યાત્મિક લાભ અને ધ્યાન માર્ગદર્શન - ભગવાન વિષ્ણુના 1000 નામ">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;600&family=Open+Sans:wght@400;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #d97706;
+            --primary-dark: #b45309;
+            --primary-light: #fbbf24;
+            --accent: #7c3aed;
+            --text: #1f2937;
+            --text-light: #6b7280;
+            --bg: #fef7ed;
+            --card-bg: #ffffff;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.7;
+            background-color: var(--bg);
+            color: var(--text);
+            background-image: radial-gradient(#fbbf24 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            color: var(--primary-dark);
+        }
+
+        /* Navbar Styles */
+        .navbar {
+            position: sticky;
+            top: 0;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow);
+            z-index: 1000;
+            padding: 0 20px;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.8rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .logo-icon {
+            margin-right: 10px;
+            font-size: 2.2rem;
+            filter: drop-shadow(0 2px 4px rgba(217, 119, 6, 0.3));
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .nav-item {
+            position: relative;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 500;
+            padding: 10px 0;
+            transition: color 0.3s;
+            display: flex;
+            align-items: center;
+            position: relative;
+        }
+
+        .nav-link:hover {
+            color: var(--primary);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--primary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Search Bar */
+        .search-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .search-box {
+            display: flex;
+            align-items: center;
+            background: #f5f5f5;
+            border-radius: 50px;
+            padding: 8px 16px;
+            transition: all 0.3s;
+            border: 1px solid transparent;
+        }
+
+        .search-box:focus-within {
+            background: #fff;
+            box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.1);
+            border-color: var(--primary-light);
+        }
+
+        .search-input {
+            border: none;
+            background: transparent;
+            outline: none;
+            width: 180px;
+            padding: 4px 8px;
+            font-family: 'Open Sans', sans-serif;
+        }
+
+        .search-btn {
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            font-family: 'Open Sans', sans-serif;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            white-space: nowrap;
+        }
+
+        .search-btn:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.2);
+        }
+
+        /* Hamburger Menu */
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: #333;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #fef7ed 0%, #fffbeb 100%);
+            padding: 60px 20px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23fbbf24' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E");
+            opacity: 0.5;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: var(--primary-dark);
+            line-height: 1.2;
+        }
+
+        /* Main Content */
+        .content {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .mantra-container {
+            background: white;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            margin-bottom: 40px;
+        }
+
+        .mantra-section {
+            padding: 30px;
+        }
+
+        .mantra-title {
+            font-family: 'Noto Sans Gujarati', sans-serif;
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 25px;
+            color: var(--primary-dark);
+            font-weight: 600;
+        }
+
+        .section-title {
+            font-family: 'Noto Sans Gujarati', sans-serif;
+            font-size: 1.5rem;
+            margin: 30px 0 15px;
+            color: var(--primary-dark);
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .section-title:first-child {
+            margin-top: 0;
+        }
+
+        /* Mantra Text Styling - Exact spacing from reference site */
+        .mantra-text {
+            font-family: 'Noto Sans Gujarati', sans-serif;
+            font-size: 1.8rem;
+            line-height: 1.4;
+            color: var(--text);
+            text-align: center;
+        }
+
+        .mantra-line {
+            margin-bottom: 15px;
+            padding: 5px 0;
+        }
+
+        .mantra-line:last-child {
+            margin-bottom: 0;
+        }
+
+        .double-line {
+            margin-bottom: 25px;
+        }
+
+        .closing-section {
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .closing-line {
+            font-family: 'Noto Sans Gujarati', sans-serif;
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        /* Benefits Section Styles */
+        .benefits-content {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        .benefits-content p {
+            margin-bottom: 25px;
+            font-size: 1.1rem;
+            text-align: center;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 35px 0;
+        }
+
+        .benefit-category {
+            background: var(--bg);
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary);
+        }
+
+        .benefit-category h3 {
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .benefit-category ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .benefit-category li {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+            font-size: 0.95rem;
+        }
+
+        .benefit-category li:before {
+            content: "•";
+            color: var(--primary);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .chanting-tips {
+            background: linear-gradient(135deg, #fef7ed 0%, #fffbeb 100%);
+            padding: 25px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+
+        .chanting-tips h3 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: var(--primary-dark);
+        }
+
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .tip {
+            text-align: center;
+        }
+
+        .tip h4 {
+            color: var(--primary-dark);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-size: 1.1rem;
+        }
+
+        .tip p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        .seo-note {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid var(--primary-light);
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        /* Offerings Section Styles */
+        .offerings-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 35px 0;
+        }
+
+        .offering-category {
+            background: var(--bg);
+            padding: 25px;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary);
+            transition: transform 0.3s ease;
+        }
+
+        .offering-category:hover {
+            transform: translateY(-5px);
+        }
+
+        .offering-category h3 {
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .offering-category ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .offering-category li {
+            margin-bottom: 12px;
+            padding-left: 20px;
+            position: relative;
+            font-size: 1rem;
+        }
+
+        .offering-category li:before {
+            content: "•";
+            color: var(--primary);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .offering-item {
+            margin-bottom: 15px;
+        }
+
+        .offering-item strong {
+            color: var(--primary-dark);
+        }
+
+        .offering-significance {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-top: 5px;
+            font-style: italic;
+        }
+
+        .ritual-guide {
+            background: linear-gradient(135deg, #fef7ed 0%, #fffbeb 100%);
+            padding: 30px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+
+        .ritual-guide h3 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: var(--primary-dark);
+        }
+
+        .guide-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .guide-step {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .guide-step h4 {
+            color: var(--primary-dark);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-size: 1.1rem;
+        }
+
+        .guide-step p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1f2937;
+            color: white;
+            padding: 20px;
+            margin-top: 80px;
+            text-align: center;
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 0 auto;
+            color: #9ca3af;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Styles */
+        @media screen and (max-width: 950px) {
+            .hamburger {
+                display: block;
+            }
+
+            .nav-menu {
+                position: fixed;
+                left: -100%;
+                top: 80px;
+                flex-direction: column;
+                background-color: white;
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+                padding: 20px 0;
+                gap: 0;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-item {
+                margin: 15px 0;
+                width: 100%;
+            }
+
+            .search-container {
+                margin-top: 15px;
+                width: 100%;
+                justify-content: center;
+                flex-direction: column;
+            }
+
+            .search-box {
+                width: 100%;
+                margin-bottom: 10px;
+            }
+
+            .search-input {
+                width: 100%;
+            }
+
+            .search-btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .mantra-section {
+                padding: 25px;
+            }
+
+            .mantra-text {
+                font-size: 1.5rem;
+            }
+
+            .mantra-title {
+                font-size: 1.8rem;
+            }
+
+            .pronunciation-table {
+                font-size: 0.9rem;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .mantra-info {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .benefits-grid, .offerings-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .tips-grid, .guide-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .benefit-category, .offering-category {
+                padding: 15px;
+            }
+
+            .pronunciation-table {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .content {
+                padding: 0 15px;
+            }
+            
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .nav-container {
+                padding: 0 15px;
+            }
+            
+            .navbar {
+                padding: 0 15px;
+            }
+            
+            .mantra-section {
+                padding: 20px 15px;
+            }
+            
+            .mantra-text {
+                font-size: 1.3rem;
+            }
+            
+            .mantra-title {
+                font-size: 1.6rem;
+            }
+            
+            .closing-line {
+                font-size: 1.4rem;
+            }
+            
+            .search-btn {
+                padding: 8px 16px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="gujarati-index.html" class="logo">
+                <span class="logo-icon">🕉️</span>
+                પવિત્ર મંત્ર પોર્ટલ
+            </a>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">અમારા વિશે</a>
+                </li>
+                <li class="nav-item">
+                    <a href="languages.html" class="nav-link">ભાષાઓ</a>
+                </li>
+                <li class="nav-item">
+                    <a href="disclaimer.html" class="nav-link">અસ્વીકૃતિ</a>
+                </li>
+                <li class="nav-item">
+                    <a href="privacypolicy.html" class="nav-link">ગોપનીયતા નીતિ</a>
+                </li>
+                <li class="nav-item">
+                    <div class="search-container">
+                        <div class="search-box">
+                            <input type="text" class="search-input" placeholder="મંત્ર શોધો...">
+                        </div>
+                        <button class="search-btn">
+                            <i class="fas fa-search"></i> શોધો
+                        </button>
+                    </div>
+                </li>
+            </ul>
+            
+            <button class="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">વિષ્ણુ સહસ્રનામ</h1>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="content">
+        <!-- Mantra Text Container -->
+        <div class="mantra-container">
+            <div class="mantra-section">
+                <div class="mantra-title">વિષ્ણુ સહસ્રનામ</div>
+                
+                <div class="mantra-text">
+                    <div class="mantra-line double-line">વિશ્વં વિષ્ણુર્વષટ્કારો ભૂતભવ્યભવત્પ્રભુઃ</div>
+                    <div class="mantra-line double-line">ભૂતકૃદ્ભૂતભૃદ્ભાવો ભૂતાત્મા ભૂતભાવનઃ ॥ ૧॥</div>
+                    
+                    <div class="mantra-line double-line">પૂતાત્મા પરમાત્મા ચ મુક્તાનાં પરમા ગતિઃ</div>
+                    <div class="mantra-line double-line">અવ્યયઃ પુરુષઃ સાક્ષી ક્ષેત્રજ્ઞોઽક્ષર એવ ચ ॥ ૨॥</div>
+                    
+                    <div class="mantra-line double-line">યોગો યોગવિદાં નેતા પ્રધાનપુરુષેશ્વરઃ</div>
+                    <div class="mantra-line double-line">નારસિંહવપુઃ શ્રીમાન્ કેશવઃ પુરુષોત્તમઃ ॥ ૩॥</div>
+                    
+                    <div class="mantra-line double-line">સર્વઃ શર્વઃ શિવઃ સ્થાણુર્ભૂતાદિર્નિધિરવ્યયઃ</div>
+                    <div class="mantra-line double-line">સમ્ભવો ભાવનો ભર્તા પ્રભવઃ પ્રભુરીશ્વરઃ ॥ ૪॥</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Origin Story Section -->
+        <div class="mantra-container">
+            <div class="mantra-section">
+                <div class="mantra-title">વિષ્ણુ સહસ્રનામની ઉત્પત્તિ</div>
+                <div class="benefits-content">
+                    <p>વિષ્ણુ સહસ્રનામ એક પવિત્ર હિંદુ સ્તોત્ર છે જેમાં ભગવાન વિષ્ણુના 1000 નામ (સહસ્રનામ) છે. આ મહાભારતના અનુશાસન પર્વમાં જોવા મળે છે, જેની રચના વેદવ્યાસે કરી હતી. આ સ્તોત્ર ભીષ્મ પિતામહ અને યુધિષ્ઠિર વચ્ચેના સંવાદ રૂપે રજૂ કરવામાં આવ્યું છે.</p>
+
+                    <div class="chanting-tips">
+                        <h3>કથા</h3>
+                        <div class="tips-grid">
+                            <div class="tip">
+                                <h4><i class="fas fa-history"></i> સંદર્ભ</h4>
+                                <p>મહાભારત યુદ્ધ પછી, યુધિષ્ઠિર મરણોન્મુખ ભીષ્મ પાસે પહોંચ્યા, જે ઉત્તરાયણના શુભ સમયની રાહ જોઈ રહ્યા હતા. યુધિષ્ઠિરે ધર્મ અને મોક્ષના માર્ગ વિશેના જવાબ માંગ્યા.</p>
+                            </div>
+                            <div class="tip">
+                                <h4><i class="fas fa-question"></i> પ્રશ્ન</h4>
+                                <p>યુધિષ્ઠિરે છ ગહન પ્રશ્નો પૂછ્યા: "સર્વશ્રેષ્ઠ આધ્યાત્મિક અભ્યાસ શું છે? પરમ દેવતા કોણ છે? સર્વોચ્ચ લક્ષ્ય શું છે? કોઈ જન્મ-મરણના ચક્રમાંથી મુક્તિ કેવી રીતે મેળવી શકે છે?"</p>
+                            </div>
+                            <div class="tip">
+                                <h4><i class="fas fa-gift"></i> રહસ્યોદ્ઘાટન</h4>
+                                <p>જવાબમાં, ભીષ્મે વિષ્ણુ સહસ્રનામનું રહસ્યોદ્ઘાટન કર્યું, સમજાવ્યું કે ભગવાન વિષ્ણુના આ હજાર નામોનો જાપ કરવો એ ધર્મ, અર્થ, કામ અને મોક્ષનો સર્વોચ્ચ માર્ગ છે.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Benefits Section -->
+        <div class="mantra-container">
+            <div class="mantra-section">
+                <div class="mantra-title">વિષ્ણુ સહસ્રનામ જપના લાભ</div>
+                
+                <div class="benefits-content">
+                    <p>વિષ્ણુ સહસ્રનામનો નિયમિત પાઠ ગહન આધ્યાત્મિક, માનસિક અને ભૌતિક લાભ લાવે છે. તેને શુદ્ધિ, સુરક્ષા અને આધ્યાત્મિક વિકાસ માટે સૌથી શક્તિશાળી વૈદિક સ્તોત્રોમાંનું એક માનવામાં આવે છે.</p>
+                    
+                    <div class="benefits-grid">
+                        <div class="benefit-category">
+                            <h3><i class="fas fa-brain"></i> આધ્યાત્મિક અને માનસિક લાભ</h3>
+                            <ul>
+                                <li>મનને શુદ્ધ કરે છે અને સંચિત પાપોને નષ્ટ કરે છે</li>
+                                <li>જન્મ-મરણના ચક્રમાંથી મુક્તિ તરફ દોરી જાય છે</li>
+                                <li>એકાગ્રતા, જ્ઞાન અને માનસિક શાંતિ વધારે છે</li>
+                                <li>અવરોધો અને નકારાત્મક ઊર્જાને દૂર કરે છે</li>
+                                <li>ભક્તિ અને આધ્યાત્મિક વલણ વિકસાવે છે</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="benefit-category">
+                            <h3><i class="fas fa-shield-alt"></i> સુરક્ષાત્મક અને સારવાર લાભ</h3>
+                            <ul>
+                                <li>ભક્તની આસપાસ એક સુરક્ષાત્મક ઢાલ બનાવે છે</li>
+                                <li>ગ્રહની પીડા અને નકારાત્મક પ્રભાવોને દૂર કરે છે</li>
+                                <li>માનસિક અને ભાવનાત્મક સારવાર પૂરી પાડે છે</li>
+                                <li>અકસ્માત અને અકાળ મૃત્યુથી બચાવે છે</li>
+                                <li>પર્યાવરણને શુદ્ધ કરે છે અને સકારાત્મક કંપન પેદા કરે છે</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="benefit-category">
+                            <h3><i class="fas fa-heart"></i> ભૌતિક અને સાંસારિક લાભ</h3>
+                            <ul>
+                                <li>ધાર્મિક ઇચ્છાઓ અને મનોકામનાઓ પૂરી કરે છે</li>
+                                <li>પ્રયત્નો અને વિજયમાં સફળતા લાવે છે</li>
+                                <li>ધન, સમૃદ્ધિ અને પ્રચુરતા પૂરી પાડે છે</li>
+                                <li>કુટુંબ અને સંબંધોમાં સુમેળ ખાતરી કરે છે</li>
+                                <li>વ્યાવસાયિક જીવનમાં સફળતા પૂરી પાડે છે</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="benefit-category">
+                            <h3><i class="fas fa-meditation"></i> સાર્વભૌમિક પહોંચ</h3>
+                            <ul>
+                                <li>જાતિ, લિંગ અથવા પંથની પરવા કર્યા વિના કોઈ પણ જાપ કરી શકે છે</li>
+                                <li>કોઈ ખાસ સમય અથવા સ્થાન પ્રતિબંધ નથી</li>
+                                <li>જાપ કરનાર અને સાંભળનાર બંનેને લાભ થાય છે</li>
+                                <li>જોરથી, ફુસફુસાટથી અથવા માનસિક રીતે ચિંતન કરી શકાય છે</li>
+                                <li>કોઈ ખાસ અનુષ્ઠાન અથવા સંસાધનોની જરૂર નથી</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="chanting-tips">
+                        <h3>મહત્તમ લાભ માટે</h3>
+                        <div class="tips-grid">
+                            <div class="tip">
+                                <h4><i class="far fa-clock"></i> જાપનો શ્રેષ્ઠ સમય</h4>
+                                <p>સવારે બ્રહ્મ મુહૂર્ત (૪:૦૦–૬:૦૦ વાગ્યે) દરમ્યાન. સંધ્યા સમય (પરોઢ અને ગોધૂલિ) પણ અત્યંત શુભ છે. નિયમિત દૈનિક અભ્યાસ શ્રેષ્ઠ પરિણામ આપે છે.</p>
+                            </div>
+                            <div class="tip">
+                                <h4><i class="fas fa-spa"></i> તૈયારી અને મુદ્રા</h4>
+                                <p>સ્નાન કરો, સ્વચ્છ કપડાં પહેરો, પૂર્વ અથવા ઉત્તર તરફ મુખ કરીને બેસો. સીધી કરોડ અને શાંત મુદ્રા જાળવો. જો ઇચ્છા હોય તો ગણતરી માટે તુલસી અથવા રુદ્રાક્ષ માળાનો ઉપયોગ કરો.</p>
+                            </div>
+                            <div class="tip">
+                                <h4><i class="fas fa-heart"></i> માનસિકતા અને ભક્તિ</h4>
+                                <p>ભક્તિ, સ્પષ્ટતા અને અર્થની સમજ સાથે જાપ કરો. ધ્વનિ કંપન પર ધ્યાન કેન્દ્રિત કરો. ઉચ્ચારણમાં સંપૂર્ણતા કરતાં સતતતા વધુ મહત્વપૂર્ણ છે.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="seo-note">
+                        <p><strong>આધ્યાત્મિક નોંધ:</strong> જેમ ભીષ્મે યુધિષ્ઠિરને કહ્યું, "જે વ્યક્તિ ભક્તિ સાથે વિષ્ણુના આ હજાર નામોનો જાપ કરે છે, તે જે કંઈ પણ ઇચ્છે છે તે પ્રાપ્ત કરે છે - ભલે તે ધર્મ (ધાર્મિકતા), અર્થ (ધન), કામ (ઇચ્છાઓ), અથવા મોક્ષ (મુક્તિ) હોય." ફલશ્રુતિ આની પુષ્ટિ કરે છે કે જે લોકો નિયમિત રીતે આ દિવ્ય સ્તોત્રનો જાપ કરે છે અથવા સાંભળે છે, તેમના માટે ક્યારેય કંઈ અશુભ થશે નહીં.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Traditional Practice Section -->
+        <div class="mantra-container">
+            <div class="mantra-section">
+                <div class="mantra-title">વિષ્ણુ સહસ્રનામની પરંપરાગત આધ્યાત્મિક પ્રથા</div>
+                
+                <div class="benefits-content">
+                    <p>જોકે વિષ્ણુ સહસ્રનામ કોઈપણ સમયે કોઈના દ્વારા જાપ કરી શકાય છે, પરંપરાગત પ્રથાઓ ગહન આધ્યાત્મિક અનુભવ માટે અનુકૂળ પવિત્ર વાતાવરણ બનાવવામાં મદદ કરે છે. પ્રાથમિક ધ્યાન હંમેશા ભક્તિ અને માનસિક એકાગ્રતા પર હોવું જોઈએ.</p>
+                    
+                    <div class="offerings-grid">
+                        <div class="offering-category">
+                            <h3><i class="fas fa-water"></i> પૂજા માટે પવિત્ર વસ્તુઓ</h3>
+                            <ul>
+                                <li class="offering-item">
+                                    <strong>તુલસી પત્ર અને ફૂલો</strong>
+                                    <div class="offering-significance">વિષ્ણુને સૌથી પ્રિય સમર્પણ - શુદ્ધતા અને ભક્તિનું પ્રતિનિધિત્વ કરે છે</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>ગંગાજળ (પવિત્ર પાણી)</strong>
+                                    <div class="offering-significance">વાતાવરણને શુદ્ધ કરે છે અને દિવ્ય આશીર્વાદ લાવે છે</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>ધૂપ અને ઘીનો દીપક</strong>
+                                    <div class="offering-significance">પર્યાવરણને શુદ્ધ કરે છે અને દિવ્ય ઉપસ્થિતિને આમંત્રણ આપે છે</div>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="offering-category">
+                            <h3><i class="fas fa-seedling"></i> પરંપરાગત સમર્પણ</h3>
+                            <ul>
+                                <li class="offering-item">
+                                    <strong>ફળ અને મીઠાઈઓ</strong>
+                                    <div class="offering-significance">દિવ્ય કૃપાની મીઠાશ અને પોષણનું પ્રતીક</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>પંચામૃત</strong>
+                                    <div class="offering-significance">જાપ પછી શુદ્ધિ માટે પાંચ ખાદ્ય પદાર્થોનું પવિત્ર મિશ્રણ</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>સફેદ રંગના ખાદ્ય પદાર્થો</strong>
+                                    <div class="offering-significance">શુદ્ધતા અને સાત્ત્વિક પ્રકૃતિનું પ્રતિનિધિત્વ કરે છે</div>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="offering-category">
+                            <h3><i class="fas fa-meditation"></i> પ્રાથમિક આધ્યાત્મિક અભ્યાસ</h3>
+                            <ul>
+                                <li class="offering-item">
+                                    <strong>ધ્યાન અને માનસિક ફોકસ</strong>
+                                    <div class="offering-significance">સાચું "સમર્પણ" વિષ્ણુના દિવ્ય સ્વરૂપ પર કેન્દ્રિત ધ્યાન છે</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>સાચો ઉચ્ચારણ</strong>
+                                    <div class="offering-significance">યોગ્ય જાપ વિશિષ્ટ આધ્યાત્મિક કંપન પેદા કરે છે</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>108 પુનરાવર્તન (માળા સાથે)</strong>
+                                    <div class="offering-significance">કેન્દ્રિત અભ્યાસ માટે પ્રાર્થના માળાનો ઉપયોગ</div>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="offering-category">
+                            <h3><i class="fas fa-place-of-worship"></i> પવિત્ર વાતાવરણ</h3>
+                            <ul>
+                                <li class="offering-item">
+                                    <strong>સ્વચ્છ ધ્યાન સ્થળ</strong>
+                                    <div class="offering-significance">ગહન અભ્યાસ માટે અનુકૂળ વાતાવરણ બનાવે છે</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>વિષ્ણુ પ્રતિમા અથવા શાલિગ્રામ</strong>
+                                    <div class="offering-significance">કલ્પના અને એકાગ્રતામાં મદદ કરે છે</div>
+                                </li>
+                                <li class="offering-item">
+                                    <strong>યોગ્ય બેઠક વ્યવસ્થા</strong>
+                                    <div class="offering-significance">આરામદાયક બેઠક મુદ્રા માટે આસન (ચટાઈ) નો ઉપયોગ</div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="ritual-guide">
+                        <h3>વિષ્ણુ સહસ્રનામ માટે પવિત્ર અભ્યાસ માર્ગદર્શિકા</h3>
+                        <div class="guide-grid">
+                            <div class="guide-step">
+                                <h4><i class="fas fa-hands"></i> પ્રાથમિક અભ્યાસ</h4>
+                                <p>ધ્યાન અને સાચા ઉચ્ચારણ પર ધ્યાન કેન્દ્રિત કરો. કેન્દ્રિત ધ્યાનનું માનસિક સમર્પણ ભૌતિક વસ્તુઓ કરતાં વધુ મહત્વપૂર્ણ છે. વિષ્ણુના દિવ્ય ગુણો પર ધ્યાન આપતા કેન્દ્રિત પુનરાવર્તન માટે માળાનો ઉપયોગ કરો.</p>
+                            </div>
+                            <div class="guide-step">
+                                <h4><i class="far fa-calendar-alt"></i> શુભ સમય</h4>
+                                <p>એકાદશીના દિવસે (11મું ચંદ્ર દિવસ) વિષ્ણુ પૂજા માટે ખાસ કરીને શક્તિશાળી છે. ગુરુવાર પણ શુભ માનવામાં આવે છે. બ્રહ્મ મુહૂર્ત (૪–૬ વાગ્યે) આધ્યાત્મિક પ્રથાઓ માટે આદર્શ છે.</p>
+                            </div>
+                            <div class="guide-step">
+                                <h4><i class="fas fa-heart"></i> આધ્યાત્મિક મહત્વ</h4>
+                                <p>વિષ્ણુ સહસ્રનામ દિવ્ય ચેતનાના પરમ સમર્પણનું પ્રતિનિધિત્વ કરે છે. ત્રિદેવમાં સંરક્ષક તરીકે, વિષ્ણુ બ્રહ્માંડની સતત ઊર્જાનું પ્રતિનિધિત્વ કરે છે. જાપ કરવો આપણને આ આદ્ય ઊર્જા સાથે જોડે છે.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="seo-note">
+                        <p><strong>સાર્વભૌમિક પ્રાર્થના અંતર્દૃષ્ટિ:</strong> વિષ્ણુ સહસ્રનામની વાસ્તવિક શક્તિ તેના અર્થની સમજ સાથે ધ્યાનપૂર્વક પુનરાવર્તનથી આવે છે. જેમ શાસ્ત્રો પુષ્ટિ કરે છે, જાતિ, લિંગ અને પંથની અવરોધો શ્રી વિષ્ણુની તેમના સહસ્રનામ દ્વારા પૂજા પર લાગુ થતા નથી. ફલશ્રુતિ આની પુષ્ટિ કરે છે કે જે કોઈ પણ ભક્તિ સાથે આ નામોનો જાપ કરશે, તે શાંતિ, સમૃદ્ધિ અને પરમ મુક્તિ પ્રાપ્ત કરશે.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-bottom">
+            <p>© 2023 પવિત્ર મંત્ર પોર્ટલ. સર્વહક્ક સુરક્ષિત.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        
+        // Close menu when clicking outside on mobile
+        document.addEventListener('click', (e) => {
+            if (window.innerWidth <= 950 && 
+                !e.target.closest('.nav-menu') && 
+                !e.target.closest('.hamburger')) {
+                navMenu.classList.remove('active');
+            }
+        });
+
+        // Search functionality
+        const searchInput = document.querySelector('.search-input');
+        const searchBtn = document.querySelector('.search-btn');
+
+        function performSearch() {
+            const searchTerm = searchInput.value.trim();
+            if (searchTerm) {
+                alert(`શોધાઈ રહ્યું છે: ${searchTerm}`);
+                // In a real implementation, you would redirect to search results
+                // window.location.href = `search.html?q=${encodeURIComponent(searchTerm)}`;
+            }
+        }
+
+        searchBtn.addEventListener('click', performSearch);
+        searchInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                performSearch();
+            }
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.padding = '0 20px';
+                navbar.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.1)';
+            } else {
+                navbar.style.padding = '0 20px';
+                navbar.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
+            }
+        });
+    </script>
+
+    <!-- ATTENTION !!-->
+<!-- Enhanced search with real-time suggestions -->
+<style>
+  /* Search suggestions dropdown styles */
+  .search-suggestions {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    max-height: 300px;
+    overflow-y: auto;
+    z-index: 1000;
+    display: none;
+    margin-top: 5px;
+  }
+
+  .search-suggestion-item {
+    padding: 12px 20px;
+    cursor: pointer;
+    border-bottom: 1px solid #f0f0f0;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .search-suggestion-item:hover {
+    background-color: #fef7ed;
+    color: var(--primary);
+  }
+
+  .search-suggestion-item:last-child {
+    border-bottom: none;
+  }
+
+  .search-suggestion-item i {
+    color: var(--primary);
+    font-size: 0.9rem;
+  }
+
+  .search-suggestion-text {
+    flex: 1;
+  }
+
+  .search-container {
+    position: relative;
+  }
+
+  /* Mobile adjustments */
+  @media screen and (max-width: 950px) {
+    .search-suggestions {
+      position: relative;
+      margin-top: 10px;
+      border-radius: 12px;
+    }
+  }
+</style>
+
+<script>
+// List of mantras for this specific language (English example)
+const mantras = [
+  { title: "હનુમાન ચાલીસા", url: "gujarati-hanuman-chalisa.html", icon: "" },
+  { title: "ગાયત્રી મંત્ર", url: "gujarati-gayatri-mantra.html", icon: "" },
+  { title: "શિવ તાંડવ સ્તોત્ર", url: "gujarati-shiva-tandav-stotram.html", icon: "" },
+  { title: "વિષ્ણુ સહસ્રનામ", url: "gujarati-vishnu-sahasranama.html", icon: "" },
+  { title: "લક્ષ્મી મંત્ર", url: "gujarati-lakshmi-mantra.html", icon: "" },
+  { title: "શ્રી દુર્ગા સ્તુતિ", url: "gujrati-shri-durga-stuti.html", icon: "" },
+  { title: "ગણેશ મંત્ર", url: "gujarati-ganesh-mantra.html", icon: "" }
+];
+
+// Use different variable names to avoid conflicts
+const mantraSearchInput = document.querySelector('.search-input');
+const mantraSearchBtn = document.querySelector('.search-btn');
+const searchContainer = document.querySelector('.search-container');
+
+// Create and append suggestions dropdown
+const suggestionsDropdown = document.createElement('div');
+suggestionsDropdown.className = 'search-suggestions';
+searchContainer.appendChild(suggestionsDropdown);
+
+// Function to show suggestions
+function showMantraSuggestions(query) {
+  const filteredMantras = mantras.filter(mantra => 
+    mantra.title.toLowerCase().includes(query.toLowerCase())
+  );
+
+  suggestionsDropdown.innerHTML = '';
+
+  if (filteredMantras.length === 0 && query.length > 0) {
+    const noResults = document.createElement('div');
+    noResults.className = 'search-suggestion-item';
+    noResults.innerHTML = `
+      <i class="fas fa-search"></i>
+      <span class="search-suggestion-text">No mantras found for "${query}"</span>
+    `;
+    suggestionsDropdown.appendChild(noResults);
+  } else {
+    filteredMantras.forEach(mantra => {
+      const suggestionItem = document.createElement('div');
+      suggestionItem.className = 'search-suggestion-item';
+      suggestionItem.innerHTML = `
+        <span>${mantra.icon}</span>
+        <span class="search-suggestion-text">${mantra.title}</span>
+        <i class="fas fa-arrow-right"></i>
+      `;
+      
+      suggestionItem.addEventListener('click', () => {
+        window.location.href = mantra.url;
+      });
+      
+      suggestionsDropdown.appendChild(suggestionItem);
+    });
+  }
+
+  // Show dropdown if there are results or search query exists
+  if (query.length > 0) {
+    suggestionsDropdown.style.display = 'block';
+  } else {
+    suggestionsDropdown.style.display = 'none';
+  }
+}
+
+// Event listeners for real-time suggestions
+mantraSearchInput.addEventListener('input', function() {
+  showMantraSuggestions(this.value);
+});
+
+mantraSearchInput.addEventListener('focus', function() {
+  if (this.value.length > 0) {
+    showMantraSuggestions(this.value);
+  }
+});
+
+// Hide suggestions when clicking outside
+document.addEventListener('click', function(e) {
+  if (!searchContainer.contains(e.target)) {
+    suggestionsDropdown.style.display = 'none';
+  }
+});
+
+// Override the existing performSearch function
+window.performSearch = function() {
+  const query = mantraSearchInput.value.toLowerCase().trim();
+  
+  if (!query) {
+    alert("Please enter a mantra name to search");
+    return;
+  }
+  
+  const result = mantras.find(m => m.title.toLowerCase().includes(query));
+
+  if(result) {
+    window.location.href = result.url;
+  } else {
+    alert(`No mantra found for "${query}"! Try: Hanuman Chalisa, Gayatri Mantra, etc.`);
+  }
+};
+
+// Handle Enter key
+mantraSearchInput.addEventListener('keypress', function(e) {
+  if (e.key === 'Enter') {
+    window.performSearch();
+  }
+});
+
+// Handle clicking on search button
+mantraSearchBtn.addEventListener('click', function() {
+  window.performSearch();
+});
+</script>
+</body>
+</html>
